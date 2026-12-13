@@ -1,0 +1,6 @@
+# 如需把 GLB/STEP 等小文件直接进 Git，可安装 git-lfs 后启用：
+#   git lfs install && git lfs track "*.glb" "*.model.bin" "*.step"
+# 然后把 .gitignore 中对应行注释掉再提交。
+# *.glb filter=lfs diff=lfs merge=lfs -text
+# *.model.bin filter=lfs diff=lfs merge=lfs -text
+# *.step filter=lfs diff=lfs merge=lfs -text

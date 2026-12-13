@@ -1,0 +1,26 @@
+# 每周刷新 catalog（检测上游新增/下线资产）
+name: Update catalog
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"  # 每周一 02:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python3 scripts/scrape_catalog.py
+      - name: 提交 catalog 变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/
+          git diff --cached --quiet || git commit -m "chore: refresh catalog from fabkit.dev" && git push

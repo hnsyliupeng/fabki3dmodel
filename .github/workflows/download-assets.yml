@@ -1,0 +1,73 @@
+# 手动触发：从 HuggingFace 下载 FabKit 资产（USD + GLB），按分类打包上传为 GitHub Release。
+# 为什么用 Release 而不是直接 git commit 二进制？
+#   全量约 34.1 GB，单文件上限 100 MB、仓库体积过大；Release 可分包（每包 < 2 GB）且可直接下载。
+#   GLB 本身很小（0.4–2 MB），如需进 Git 仓库，可在本 workflow 基础上加 git-lfs 提交步骤。
+name: Download FabKit assets
+
+on:
+  workflow_dispatch:
+    inputs:
+      category:
+        description: "分类 slug（留空=全部）。如 automation / cutting-forming / material-handling / metrology"
+        required: false
+        default: ""
+      asset:
+        description: "单个资产 id（留空=全部）。如 press_brake"
+        required: false
+        default: ""
+      formats:
+        description: "格式（逗号分隔）"
+        required: false
+        default: "usd,glb"
+      sizes:
+        description: "尺寸：default | all"
+        required: false
+        default: "default"
+      tag:
+        description: "Release 标签（留空=自动 fabkit-YYYYMMDD）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 下载资产
+        run: |
+          ARGS=(--kind machines --formats "${{ inputs.formats }}" --sizes "${{ inputs.sizes }}")
+          if [ -n "${{ inputs.category }}" ]; then ARGS+=(--category "${{ inputs.category }}"); fi
+          if [ -n "${{ inputs.asset }}" ]; then ARGS+=(--asset "${{ inputs.asset }}"); fi
+          python3 scripts/download_fabkit.py "${ARGS[@]}"
+      - name: 按分类打包（每包 < 2 GB）
+        run: |
+          mkdir -p dist
+          for d in assets/*/; do
+            name=$(basename "$d")
+            [ "$name" = "_download_report.json" ] && continue
+            # 空目录跳过
+            if [ -z "$(find "$d" -type f | head -n1)" ]; then continue; fi
+            tar -czf "dist/fabkit-${name}.tar.gz" "$d"
+            ls -lh "dist/fabkit-${name}.tar.gz"
+          done
+          cp assets/_download_report.json dist/ 2>/dev/null || true
+          ls -lh dist/
+      - name: 发布 Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ inputs.tag }}"
+          if [ -z "$TAG" ]; then TAG="fabkit-$(date +%Y%m%d)"; fi
+          echo "Release tag: $TAG"
+          gh release create "$TAG" dist/* \
+            --title "FabKit 资产包 $TAG（USD + GLB，按分类）" \
+            --notes "来源: https://fabkit.dev/library · HuggingFace alaaeldakrory/fabkit · CC BY 4.0（请注明 FabKit）。
+          解包后结构: assets/<分类>/<资产>/<id>_<尺寸>_usd.zip + <id>_<尺寸>.glb
+          校验: 见 assets/_download_report.json（sha256 来自上游 manifest.json）。" \
+            || gh release upload "$TAG" dist/* --clobber

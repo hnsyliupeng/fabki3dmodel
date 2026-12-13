@@ -1,0 +1,4303 @@
+{
+  "generated": "2026-12-13",
+  "source": "https://fabkit.dev/library",
+  "count": 179,
+  "machines": [
+    {
+      "id": "die_casting_machine",
+      "name": "Cold-chamber die casting machine 400 t",
+      "category": "Plastics & casting",
+      "category_slug": "plastics-casting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=die_casting_machine",
+      "hf_prefix": "assets/die_casting_machine/",
+      "local_dir": "assets/plastics-casting/die_casting_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "gantry_palletizer_cell",
+      "name": "Gantry palletizer cell",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=gantry_palletizer_cell",
+      "hf_prefix": "assets/gantry_palletizer_cell/",
+      "local_dir": "assets/automation/gantry_palletizer_cell/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "rotary_indexer_assembly_station",
+      "name": "Rotary indexer assembly station",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=rotary_indexer_assembly_station",
+      "hf_prefix": "assets/rotary_indexer_assembly_station/",
+      "local_dir": "assets/automation/rotary_indexer_assembly_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "robotic_machine_tending_cell",
+      "name": "Robotic machine-tending cell",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=robotic_machine_tending_cell",
+      "hf_prefix": "assets/robotic_machine_tending_cell/",
+      "local_dir": "assets/automation/robotic_machine_tending_cell/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cylindrical_cell_sorting_loading_machine",
+      "name": "Cylindrical cell sorting and loading machine",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cylindrical_cell_sorting_loading_machine",
+      "hf_prefix": "assets/cylindrical_cell_sorting_loading_machine/",
+      "local_dir": "assets/automation/cylindrical_cell_sorting_loading_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cnc_vertical_machining_centre",
+      "name": "CNC vertical machining centre",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cnc_vertical_machining_centre",
+      "hf_prefix": "assets/cnc_vertical_machining_centre/",
+      "local_dir": "assets/machine-tools/cnc_vertical_machining_centre/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "battery_pack_multi_spindle_fastening_gantry",
+      "name": "Battery pack multi-spindle fastening gantry",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=battery_pack_multi_spindle_fastening_gantry",
+      "hf_prefix": "assets/battery_pack_multi_spindle_fastening_gantry/",
+      "local_dir": "assets/automation/battery_pack_multi_spindle_fastening_gantry/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "four_axis_palletizing_robot",
+      "name": "4-axis palletizing robot",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=four_axis_palletizing_robot",
+      "hf_prefix": "assets/four_axis_palletizing_robot/",
+      "local_dir": "assets/automation/four_axis_palletizing_robot/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cell_stacking_robot_station",
+      "name": "Cell stacking robot station",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cell_stacking_robot_station",
+      "hf_prefix": "assets/cell_stacking_robot_station/",
+      "local_dir": "assets/automation/cell_stacking_robot_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "thermal_pad_gap_filler_dispensing_station",
+      "name": "Thermal pad gap filler dispensing station",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=thermal_pad_gap_filler_dispensing_station",
+      "hf_prefix": "assets/thermal_pad_gap_filler_dispensing_station/",
+      "local_dir": "assets/automation/thermal_pad_gap_filler_dispensing_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "fibre_laser_cutting_machine",
+      "name": "Fibre laser cutting machine with shuttle table",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=fibre_laser_cutting_machine",
+      "hf_prefix": "assets/fibre_laser_cutting_machine/",
+      "local_dir": "assets/cutting-forming/fibre_laser_cutting_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "module_compression_end_plate_station",
+      "name": "Module compression and end-plate station",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=module_compression_end_plate_station",
+      "hf_prefix": "assets/module_compression_end_plate_station/",
+      "local_dir": "assets/automation/module_compression_end_plate_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "six_axis_heavy_robot",
+      "name": "Six-axis heavy-payload robot",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=six_axis_heavy_robot",
+      "hf_prefix": "assets/six_axis_heavy_robot/",
+      "local_dir": "assets/automation/six_axis_heavy_robot/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "robotic_bin_picking_cell",
+      "name": "Robotic bin-picking cell",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=robotic_bin_picking_cell",
+      "hf_prefix": "assets/robotic_bin_picking_cell/",
+      "local_dir": "assets/automation/robotic_bin_picking_cell/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "robot_7th_axis_linear_track",
+      "name": "Robot 7th-axis linear track",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=robot_7th_axis_linear_track",
+      "hf_prefix": "assets/robot_7th_axis_linear_track/",
+      "local_dir": "assets/automation/robot_7th_axis_linear_track/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "press_brake",
+      "name": "Press brake",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=press_brake",
+      "hf_prefix": "assets/press_brake/",
+      "local_dir": "assets/cutting-forming/press_brake/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "delta_robot_picker",
+      "name": "Delta robot picker (3-arm parallel + 4th axis)",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=delta_robot_picker",
+      "hf_prefix": "assets/delta_robot_picker/",
+      "local_dir": "assets/automation/delta_robot_picker/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "six_axis_articulated_robot",
+      "name": "Six-axis articulated robot",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=six_axis_articulated_robot",
+      "hf_prefix": "assets/six_axis_articulated_robot/",
+      "local_dir": "assets/automation/six_axis_articulated_robot/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "nightshift_dual_arm_robot",
+      "name": "Nightshift dual-arm robot",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=nightshift_dual_arm_robot",
+      "hf_prefix": "assets/nightshift_dual_arm_robot/",
+      "local_dir": "assets/automation/nightshift_dual_arm_robot/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cobot_6axis",
+      "name": "Collaborative six-axis robot (cobot)",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=cobot_6axis",
+      "hf_prefix": "assets/cobot_6axis/",
+      "local_dir": "assets/automation/cobot_6axis/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "horizontal_injection_moulding_machine",
+      "name": "Horizontal injection moulding machine 250 t",
+      "category": "Plastics & casting",
+      "category_slug": "plastics-casting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=horizontal_injection_moulding_machine",
+      "hf_prefix": "assets/horizontal_injection_moulding_machine/",
+      "local_dir": "assets/plastics-casting/horizontal_injection_moulding_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "scara_robot",
+      "name": "4-axis SCARA robot",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=scara_robot",
+      "hf_prefix": "assets/scara_robot/",
+      "local_dir": "assets/automation/scara_robot/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pneumatic_pick_and_place_module",
+      "name": "Pneumatic pick-and-place module",
+      "category": "Automation",
+      "category_slug": "automation",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pneumatic_pick_and_place_module",
+      "hf_prefix": "assets/pneumatic_pick_and_place_module/",
+      "local_dir": "assets/automation/pneumatic_pick_and_place_module/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cross_belt_sorter_loop",
+      "name": "Cross-belt sorter loop",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cross_belt_sorter_loop",
+      "hf_prefix": "assets/cross_belt_sorter_loop/",
+      "local_dir": "assets/material-handling/cross_belt_sorter_loop/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "rotary_arm_stretch_wrapper",
+      "name": "Rotary arm stretch wrapper",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=rotary_arm_stretch_wrapper",
+      "hf_prefix": "assets/rotary_arm_stretch_wrapper/",
+      "local_dir": "assets/material-handling/rotary_arm_stretch_wrapper/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "bridge_crane",
+      "name": "Freestanding bridge (workstation) crane",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=bridge_crane",
+      "hf_prefix": "assets/bridge_crane/",
+      "local_dir": "assets/lifting/bridge_crane/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "robotic_palletizer_cell",
+      "name": "Robotic palletizer cell",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=robotic_palletizer_cell",
+      "hf_prefix": "assets/robotic_palletizer_cell/",
+      "local_dir": "assets/material-handling/robotic_palletizer_cell/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "layer_palletizer",
+      "name": "Automatic floor-level layer palletizer",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=layer_palletizer",
+      "hf_prefix": "assets/layer_palletizer/",
+      "local_dir": "assets/material-handling/layer_palletizer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "orbital_ring_wrapper",
+      "name": "Orbital ring wrapper (long loads)",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=orbital_ring_wrapper",
+      "hf_prefix": "assets/orbital_ring_wrapper/",
+      "local_dir": "assets/material-handling/orbital_ring_wrapper/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "spiral_conveyor",
+      "name": "Spiral slat conveyor",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=spiral_conveyor",
+      "hf_prefix": "assets/spiral_conveyor/",
+      "local_dir": "assets/material-handling/spiral_conveyor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "jib_crane",
+      "name": "Pillar jib crane",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=jib_crane",
+      "hf_prefix": "assets/jib_crane/",
+      "local_dir": "assets/lifting/jib_crane/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "bulk_bag_discharge_station",
+      "name": "Bulk bag discharge station",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=bulk_bag_discharge_station",
+      "hf_prefix": "assets/bulk_bag_discharge_station/",
+      "local_dir": "assets/material-handling/bulk_bag_discharge_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "hydraulic_bin_tipper",
+      "name": "Hydraulic bin tipper",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=hydraulic_bin_tipper",
+      "hf_prefix": "assets/hydraulic_bin_tipper/",
+      "local_dir": "assets/material-handling/hydraulic_bin_tipper/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pallet_dispenser",
+      "name": "Pallet dispenser",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pallet_dispenser",
+      "hf_prefix": "assets/pallet_dispenser/",
+      "local_dir": "assets/material-handling/pallet_dispenser/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pallet_stretch_wrapper",
+      "name": "Pallet stretch wrapper",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pallet_stretch_wrapper",
+      "hf_prefix": "assets/pallet_stretch_wrapper/",
+      "local_dir": "assets/material-handling/pallet_stretch_wrapper/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "tugger_amr_cart_train",
+      "name": "Autonomous tugger with cart train",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=tugger_amr_cart_train",
+      "hf_prefix": "assets/tugger_amr_cart_train/",
+      "local_dir": "assets/material-handling/tugger_amr_cart_train/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cable_reel_payoff_stand",
+      "name": "Cable reel payoff stand",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cable_reel_payoff_stand",
+      "hf_prefix": "assets/cable_reel_payoff_stand/",
+      "local_dir": "assets/material-handling/cable_reel_payoff_stand/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "walkie_pallet_stacker",
+      "name": "Walk-behind electric pallet stacker",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=walkie_pallet_stacker",
+      "hf_prefix": "assets/walkie_pallet_stacker/",
+      "local_dir": "assets/material-handling/walkie_pallet_stacker/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "autonomous_pallet_jack_amr",
+      "name": "Autonomous pallet jack AMR",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=autonomous_pallet_jack_amr",
+      "hf_prefix": "assets/autonomous_pallet_jack_amr/",
+      "local_dir": "assets/material-handling/autonomous_pallet_jack_amr/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "dock_leveler",
+      "name": "Hydraulic dock leveler",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=dock_leveler",
+      "hf_prefix": "assets/dock_leveler/",
+      "local_dir": "assets/material-handling/dock_leveler/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "automatic_tote_destacker",
+      "name": "Automatic tote destacker",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=automatic_tote_destacker",
+      "hf_prefix": "assets/automatic_tote_destacker/",
+      "local_dir": "assets/material-handling/automatic_tote_destacker/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "chip_conveyor_hinged_steel_belt",
+      "name": "Chip conveyor (hinged steel belt)",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=chip_conveyor_hinged_steel_belt",
+      "hf_prefix": "assets/chip_conveyor_hinged_steel_belt/",
+      "local_dir": "assets/material-handling/chip_conveyor_hinged_steel_belt/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pallet_turntable_conveyor",
+      "name": "90-degree pallet turntable conveyor",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=pallet_turntable_conveyor",
+      "hf_prefix": "assets/pallet_turntable_conveyor/",
+      "local_dir": "assets/material-handling/pallet_turntable_conveyor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "mdr_accumulation_conveyor",
+      "name": "MDR zero-pressure accumulation conveyor",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=mdr_accumulation_conveyor",
+      "hf_prefix": "assets/mdr_accumulation_conveyor/",
+      "local_dir": "assets/material-handling/mdr_accumulation_conveyor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "semi_auto_strapping_machine",
+      "name": "Semi-automatic strapping machine",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=semi_auto_strapping_machine",
+      "hf_prefix": "assets/semi_auto_strapping_machine/",
+      "local_dir": "assets/material-handling/semi_auto_strapping_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "incline_cleated_belt_conveyor",
+      "name": "Incline cleated belt conveyor",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=incline_cleated_belt_conveyor",
+      "hf_prefix": "assets/incline_cleated_belt_conveyor/",
+      "local_dir": "assets/material-handling/incline_cleated_belt_conveyor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "chain_driven_live_roller_pallet_conveyor",
+      "name": "Chain-driven live roller (CDLR) pallet conveyor",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=chain_driven_live_roller_pallet_conveyor",
+      "hf_prefix": "assets/chain_driven_live_roller_pallet_conveyor/",
+      "local_dir": "assets/material-handling/chain_driven_live_roller_pallet_conveyor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "powered_belt_conveyor_module",
+      "name": "Powered belt conveyor module",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=powered_belt_conveyor_module",
+      "hf_prefix": "assets/powered_belt_conveyor_module/",
+      "local_dir": "assets/material-handling/powered_belt_conveyor_module/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "shrink_wrap_tunnel",
+      "name": "Heat shrink tunnel",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=shrink_wrap_tunnel",
+      "hf_prefix": "assets/shrink_wrap_tunnel/",
+      "local_dir": "assets/material-handling/shrink_wrap_tunnel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "outfeed_roller_station",
+      "name": "Outfeed roller station",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=outfeed_roller_station",
+      "hf_prefix": "assets/outfeed_roller_station/",
+      "local_dir": "assets/material-handling/outfeed_roller_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pop_up_wheel_sorter",
+      "name": "Pop-up steerable wheel sorter",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=pop_up_wheel_sorter",
+      "hf_prefix": "assets/pop_up_wheel_sorter/",
+      "local_dir": "assets/material-handling/pop_up_wheel_sorter/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "gravity_roller_conveyor",
+      "name": "Gravity roller conveyor",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=gravity_roller_conveyor",
+      "hf_prefix": "assets/gravity_roller_conveyor/",
+      "local_dir": "assets/material-handling/gravity_roller_conveyor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "tugger_cart",
+      "name": "Tugger train cart",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=tugger_cart",
+      "hf_prefix": "assets/tugger_cart/",
+      "local_dir": "assets/material-handling/tugger_cart/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "omnidirectional_heavy_amr",
+      "name": "Omnidirectional heavy-load AMR (mecanum platform)",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=omnidirectional_heavy_amr",
+      "hf_prefix": "assets/omnidirectional_heavy_amr/",
+      "local_dir": "assets/material-handling/omnidirectional_heavy_amr/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "right_angle_transfer_unit",
+      "name": "Right-angle transfer unit",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=right_angle_transfer_unit",
+      "hf_prefix": "assets/right_angle_transfer_unit/",
+      "local_dir": "assets/material-handling/right_angle_transfer_unit/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "roller_top_amr",
+      "name": "Roller-top AMR (conveyor transfer robot)",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=roller_top_amr",
+      "hf_prefix": "assets/roller_top_amr/",
+      "local_dir": "assets/material-handling/roller_top_amr/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "lifting_amr",
+      "name": "Lifting AMR (jacking robot)",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=lifting_amr",
+      "hf_prefix": "assets/lifting_amr/",
+      "local_dir": "assets/material-handling/lifting_amr/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "fixture_pallet",
+      "name": "Fixture pallet",
+      "category": "Material handling",
+      "category_slug": "material-handling",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=fixture_pallet",
+      "hf_prefix": "assets/fixture_pallet/",
+      "local_dir": "assets/material-handling/fixture_pallet/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "waterjet_cutting_machine",
+      "name": "Waterjet cutting machine",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=waterjet_cutting_machine",
+      "hf_prefix": "assets/waterjet_cutting_machine/",
+      "local_dir": "assets/cutting-forming/waterjet_cutting_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "three_roll_plate_bending_machine",
+      "name": "Three-roll plate bending machine",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=three_roll_plate_bending_machine",
+      "hf_prefix": "assets/three_roll_plate_bending_machine/",
+      "local_dir": "assets/cutting-forming/three_roll_plate_bending_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cnc_plasma_cutting_table",
+      "name": "CNC plasma cutting table 1500 x 3000",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cnc_plasma_cutting_table",
+      "hf_prefix": "assets/cnc_plasma_cutting_table/",
+      "local_dir": "assets/cutting-forming/cnc_plasma_cutting_table/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "four_column_hydraulic_press",
+      "name": "Four-column hydraulic press",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=four_column_hydraulic_press",
+      "hf_prefix": "assets/four_column_hydraulic_press/",
+      "local_dir": "assets/cutting-forming/four_column_hydraulic_press/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cnc_tube_bender",
+      "name": "CNC tube bender",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cnc_tube_bender",
+      "hf_prefix": "assets/cnc_tube_bender/",
+      "local_dir": "assets/cutting-forming/cnc_tube_bender/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "mechanical_stamping_press",
+      "name": "Mechanical C-frame stamping press",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=mechanical_stamping_press",
+      "hf_prefix": "assets/mechanical_stamping_press/",
+      "local_dir": "assets/cutting-forming/mechanical_stamping_press/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "ironworker",
+      "name": "Hydraulic ironworker",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=ironworker",
+      "hf_prefix": "assets/ironworker/",
+      "local_dir": "assets/cutting-forming/ironworker/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "box_and_pan_brake",
+      "name": "Manual box and pan finger brake",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=box_and_pan_brake",
+      "hf_prefix": "assets/box_and_pan_brake/",
+      "local_dir": "assets/cutting-forming/box_and_pan_brake/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "hydraulic_shop_press",
+      "name": "Hydraulic shop press",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=hydraulic_shop_press",
+      "hf_prefix": "assets/hydraulic_shop_press/",
+      "local_dir": "assets/cutting-forming/hydraulic_shop_press/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "power_forging_hammer",
+      "name": "Power forging hammer",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=power_forging_hammer",
+      "hf_prefix": "assets/power_forging_hammer/",
+      "local_dir": "assets/cutting-forming/power_forging_hammer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pipe_threading_machine",
+      "name": "Pipe threading machine",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pipe_threading_machine",
+      "hf_prefix": "assets/pipe_threading_machine/",
+      "local_dir": "assets/cutting-forming/pipe_threading_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "hydraulic_hose_crimper",
+      "name": "Hydraulic hose crimping machine",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=hydraulic_hose_crimper",
+      "hf_prefix": "assets/hydraulic_hose_crimper/",
+      "local_dir": "assets/cutting-forming/hydraulic_hose_crimper/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "laser_marking_machine",
+      "name": "Laser marking machine",
+      "category": "Cutting & forming",
+      "category_slug": "cutting-forming",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=laser_marking_machine",
+      "hf_prefix": "assets/laser_marking_machine/",
+      "local_dir": "assets/cutting-forming/laser_marking_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "horizontal_boring_mill",
+      "name": "Horizontal boring mill (table type)",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=horizontal_boring_mill",
+      "hf_prefix": "assets/horizontal_boring_mill/",
+      "local_dir": "assets/machine-tools/horizontal_boring_mill/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "horizontal_machining_centre_pallet_changer",
+      "name": "Horizontal machining centre with pallet changer",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=horizontal_machining_centre_pallet_changer",
+      "hf_prefix": "assets/horizontal_machining_centre_pallet_changer/",
+      "local_dir": "assets/machine-tools/horizontal_machining_centre_pallet_changer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cnc_router",
+      "name": "CNC gantry router",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cnc_router",
+      "hf_prefix": "assets/cnc_router/",
+      "local_dir": "assets/machine-tools/cnc_router/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cnc_slant_bed_turning_centre",
+      "name": "CNC slant-bed turning centre",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cnc_slant_bed_turning_centre",
+      "hf_prefix": "assets/cnc_slant_bed_turning_centre/",
+      "local_dir": "assets/machine-tools/cnc_slant_bed_turning_centre/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "wire_edm_machine",
+      "name": "CNC wire EDM machine",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=wire_edm_machine",
+      "hf_prefix": "assets/wire_edm_machine/",
+      "local_dir": "assets/machine-tools/wire_edm_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "radial_arm_drill",
+      "name": "Radial arm drilling machine",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=radial_arm_drill",
+      "hf_prefix": "assets/radial_arm_drill/",
+      "local_dir": "assets/machine-tools/radial_arm_drill/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "surface_grinder",
+      "name": "Surface grinder",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=surface_grinder",
+      "hf_prefix": "assets/surface_grinder/",
+      "local_dir": "assets/machine-tools/surface_grinder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "manual_knee_mill",
+      "name": "Manual knee mill",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=manual_knee_mill",
+      "hf_prefix": "assets/manual_knee_mill/",
+      "local_dir": "assets/machine-tools/manual_knee_mill/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "horizontal_band_saw",
+      "name": "Horizontal metal-cutting band saw",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=horizontal_band_saw",
+      "hf_prefix": "assets/horizontal_band_saw/",
+      "local_dir": "assets/machine-tools/horizontal_band_saw/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "downdraft_grinding_table",
+      "name": "Downdraft grinding table",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=downdraft_grinding_table",
+      "hf_prefix": "assets/downdraft_grinding_table/",
+      "local_dir": "assets/machine-tools/downdraft_grinding_table/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "manual_engine_lathe",
+      "name": "Manual engine lathe",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=manual_engine_lathe",
+      "hf_prefix": "assets/manual_engine_lathe/",
+      "local_dir": "assets/machine-tools/manual_engine_lathe/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cold_saw",
+      "name": "Circular cold saw",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cold_saw",
+      "hf_prefix": "assets/cold_saw/",
+      "local_dir": "assets/machine-tools/cold_saw/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pillar_drill",
+      "name": "Pillar drill",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pillar_drill",
+      "hf_prefix": "assets/pillar_drill/",
+      "local_dir": "assets/machine-tools/pillar_drill/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pedestal_bench_grinder",
+      "name": "Pedestal bench grinder",
+      "category": "Machine tools",
+      "category_slug": "machine-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pedestal_bench_grinder",
+      "hf_prefix": "assets/pedestal_bench_grinder/",
+      "local_dir": "assets/machine-tools/pedestal_bench_grinder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "column_boom_welding_manipulator",
+      "name": "Column and boom welding manipulator with pipe turning rolls",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=column_boom_welding_manipulator",
+      "hf_prefix": "assets/column_boom_welding_manipulator/",
+      "local_dir": "assets/welding/column_boom_welding_manipulator/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "robotic_welding_cell",
+      "name": "Robotic welding cell",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=robotic_welding_cell",
+      "hf_prefix": "assets/robotic_welding_cell/",
+      "local_dir": "assets/welding/robotic_welding_cell/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "robotic_arc_welding_cell_two_station",
+      "name": "Two-station robotic arc welding cell",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=robotic_arc_welding_cell_two_station",
+      "hf_prefix": "assets/robotic_arc_welding_cell_two_station/",
+      "local_dir": "assets/welding/robotic_arc_welding_cell_two_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "induction_welding_machine",
+      "name": "Induction heating and brazing station",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=induction_welding_machine",
+      "hf_prefix": "assets/induction_welding_machine/",
+      "local_dir": "assets/welding/induction_welding_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "resistance_seam_welder",
+      "name": "Resistance seam welder",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=resistance_seam_welder",
+      "hf_prefix": "assets/resistance_seam_welder/",
+      "local_dir": "assets/welding/resistance_seam_welder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "weld_positioner",
+      "name": "Weld positioner (tilt and rotate)",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=weld_positioner",
+      "hf_prefix": "assets/weld_positioner/",
+      "local_dir": "assets/welding/weld_positioner/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "welding_table",
+      "name": "Welding fixture table",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=welding_table",
+      "hf_prefix": "assets/welding_table/",
+      "local_dir": "assets/welding/welding_table/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "ultrasonic_welder",
+      "name": "Ultrasonic plastic welding press",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=ultrasonic_welder",
+      "hf_prefix": "assets/ultrasonic_welder/",
+      "local_dir": "assets/welding/ultrasonic_welder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pedestal_spot_welder",
+      "name": "Pedestal rocker-arm spot welder",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pedestal_spot_welder",
+      "hf_prefix": "assets/pedestal_spot_welder/",
+      "local_dir": "assets/welding/pedestal_spot_welder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "fume_extraction_arm",
+      "name": "Fume extraction arm",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=fume_extraction_arm",
+      "hf_prefix": "assets/fume_extraction_arm/",
+      "local_dir": "assets/welding/fume_extraction_arm/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "tig_welder_on_cart",
+      "name": "TIG welder on cart",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=tig_welder_on_cart",
+      "hf_prefix": "assets/tig_welder_on_cart/",
+      "local_dir": "assets/welding/tig_welder_on_cart/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "stud_welder",
+      "name": "Drawn-arc stud welder",
+      "category": "Welding",
+      "category_slug": "welding",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=stud_welder",
+      "hf_prefix": "assets/stud_welder/",
+      "local_dir": "assets/welding/stud_welder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "extrusion_blow_moulding_machine",
+      "name": "Extrusion blow moulding machine",
+      "category": "Plastics & casting",
+      "category_slug": "plastics-casting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=extrusion_blow_moulding_machine",
+      "hf_prefix": "assets/extrusion_blow_moulding_machine/",
+      "local_dir": "assets/plastics-casting/extrusion_blow_moulding_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "thermoforming_machine",
+      "name": "Vacuum forming machine",
+      "category": "Plastics & casting",
+      "category_slug": "plastics-casting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=thermoforming_machine",
+      "hf_prefix": "assets/thermoforming_machine/",
+      "local_dir": "assets/plastics-casting/thermoforming_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "waam_robot_cell",
+      "name": "Wire-arc additive (WAAM) robot cell",
+      "category": "Additive",
+      "category_slug": "additive",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=waam_robot_cell",
+      "hf_prefix": "assets/waam_robot_cell/",
+      "local_dir": "assets/additive/waam_robot_cell/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pellet_extrusion_printer",
+      "name": "Pellet extrusion large-area printer",
+      "category": "Additive",
+      "category_slug": "additive",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pellet_extrusion_printer",
+      "hf_prefix": "assets/pellet_extrusion_printer/",
+      "local_dir": "assets/additive/pellet_extrusion_printer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "large_format_fdm_printer",
+      "name": "Large-format FDM printer",
+      "category": "Additive",
+      "category_slug": "additive",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=large_format_fdm_printer",
+      "hf_prefix": "assets/large_format_fdm_printer/",
+      "local_dir": "assets/additive/large_format_fdm_printer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "delta_paste_printer",
+      "name": "Delta paste printer (clay / mortar)",
+      "category": "Additive",
+      "category_slug": "additive",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=delta_paste_printer",
+      "hf_prefix": "assets/delta_paste_printer/",
+      "local_dir": "assets/additive/delta_paste_printer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "belt_3d_printer",
+      "name": "Belt 3D printer (infinite-Z)",
+      "category": "Additive",
+      "category_slug": "additive",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=belt_3d_printer",
+      "hf_prefix": "assets/belt_3d_printer/",
+      "local_dir": "assets/additive/belt_3d_printer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "battery_pack_helium_leak_test_chamber",
+      "name": "Battery pack helium leak test chamber",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=battery_pack_helium_leak_test_chamber",
+      "hf_prefix": "assets/battery_pack_helium_leak_test_chamber/",
+      "local_dir": "assets/metrology/battery_pack_helium_leak_test_chamber/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "battery_module_hipot_tester_station",
+      "name": "Battery module hipot tester station",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=battery_module_hipot_tester_station",
+      "hf_prefix": "assets/battery_module_hipot_tester_station/",
+      "local_dir": "assets/metrology/battery_module_hipot_tester_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "coordinate_measuring_machine",
+      "name": "Coordinate measuring machine (CNC bridge CMM)",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=coordinate_measuring_machine",
+      "hf_prefix": "assets/coordinate_measuring_machine/",
+      "local_dir": "assets/metrology/coordinate_measuring_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "metal_detector_conveyor",
+      "name": "Inline metal detector conveyor",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=metal_detector_conveyor",
+      "hf_prefix": "assets/metal_detector_conveyor/",
+      "local_dir": "assets/metrology/metal_detector_conveyor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "vision_inspection_tunnel",
+      "name": "Inline vision inspection tunnel",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=vision_inspection_tunnel",
+      "hf_prefix": "assets/vision_inspection_tunnel/",
+      "local_dir": "assets/metrology/vision_inspection_tunnel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "check_weigher_reject_conveyor",
+      "name": "Check weigher with reject conveyor",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=check_weigher_reject_conveyor",
+      "hf_prefix": "assets/check_weigher_reject_conveyor/",
+      "local_dir": "assets/metrology/check_weigher_reject_conveyor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "tool_presetter",
+      "name": "Tool presetter",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=tool_presetter",
+      "hf_prefix": "assets/tool_presetter/",
+      "local_dir": "assets/metrology/tool_presetter/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "laser_tracker",
+      "name": "Laser tracker on a tripod with castor dolly",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=laser_tracker",
+      "hf_prefix": "assets/laser_tracker/",
+      "local_dir": "assets/metrology/laser_tracker/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "floor_platform_scale",
+      "name": "Low-profile platform floor scale",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=floor_platform_scale",
+      "hf_prefix": "assets/floor_platform_scale/",
+      "local_dir": "assets/metrology/floor_platform_scale/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "granite_surface_plate_with_height_gauge",
+      "name": "Granite surface plate on a stand with a digital height gauge",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=granite_surface_plate_with_height_gauge",
+      "hf_prefix": "assets/granite_surface_plate_with_height_gauge/",
+      "local_dir": "assets/metrology/granite_surface_plate_with_height_gauge/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "vision_measuring_machine",
+      "name": "Video measuring machine (benchtop vision measuring system)",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=vision_measuring_machine",
+      "hf_prefix": "assets/vision_measuring_machine/",
+      "local_dir": "assets/metrology/vision_measuring_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "optical_comparator",
+      "name": "Optical comparator (profile projector, vertical screen with hood)",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=optical_comparator",
+      "hf_prefix": "assets/optical_comparator/",
+      "local_dir": "assets/metrology/optical_comparator/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "roundness_form_tester",
+      "name": "Roundness and form tester",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=roundness_form_tester",
+      "hf_prefix": "assets/roundness_form_tester/",
+      "local_dir": "assets/metrology/roundness_form_tester/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cmm_pallet_dock",
+      "name": "CMM pallet dock",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cmm_pallet_dock",
+      "hf_prefix": "assets/cmm_pallet_dock/",
+      "local_dir": "assets/metrology/cmm_pallet_dock/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "vickers_microhardness_tester",
+      "name": "Vickers microhardness tester",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=vickers_microhardness_tester",
+      "hf_prefix": "assets/vickers_microhardness_tester/",
+      "local_dir": "assets/metrology/vickers_microhardness_tester/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "surface_roughness_tester_stand",
+      "name": "Surface roughness tester on granite stand",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=surface_roughness_tester_stand",
+      "hf_prefix": "assets/surface_roughness_tester_stand/",
+      "local_dir": "assets/metrology/surface_roughness_tester_stand/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "rockwell_hardness_tester",
+      "name": "Rockwell hardness tester (bench dial type)",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=rockwell_hardness_tester",
+      "hf_prefix": "assets/rockwell_hardness_tester/",
+      "local_dir": "assets/metrology/rockwell_hardness_tester/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "gauge_block_cabinet",
+      "name": "Gauge block cabinet",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=gauge_block_cabinet",
+      "hf_prefix": "assets/gauge_block_cabinet/",
+      "local_dir": "assets/metrology/gauge_block_cabinet/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "four_post_freestanding_workstation_crane",
+      "name": "Four-post freestanding workstation crane",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=four_post_freestanding_workstation_crane",
+      "hf_prefix": "assets/four_post_freestanding_workstation_crane/",
+      "local_dir": "assets/lifting/four_post_freestanding_workstation_crane/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "wall_mounted_jib_crane",
+      "name": "Wall-mounted jib crane",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=wall_mounted_jib_crane",
+      "hf_prefix": "assets/wall_mounted_jib_crane/",
+      "local_dir": "assets/lifting/wall_mounted_jib_crane/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "articulating_jib_crane",
+      "name": "Articulating jib crane",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=articulating_jib_crane",
+      "hf_prefix": "assets/articulating_jib_crane/",
+      "local_dir": "assets/lifting/articulating_jib_crane/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "four_leg_mobile_gantry_crane",
+      "name": "Four-leg mobile gantry crane",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=four_leg_mobile_gantry_crane",
+      "hf_prefix": "assets/four_leg_mobile_gantry_crane/",
+      "local_dir": "assets/lifting/four_leg_mobile_gantry_crane/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "electric_chain_hoist",
+      "name": "Electric chain hoist with trolley",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=electric_chain_hoist",
+      "hf_prefix": "assets/electric_chain_hoist/",
+      "local_dir": "assets/lifting/electric_chain_hoist/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "lift_assist_manipulator",
+      "name": "Pneumatic lift-assist manipulator arm",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=lift_assist_manipulator",
+      "hf_prefix": "assets/lift_assist_manipulator/",
+      "local_dir": "assets/lifting/lift_assist_manipulator/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "drum_lifter_rotator",
+      "name": "Drum lifter and rotator (mobile)",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=drum_lifter_rotator",
+      "hf_prefix": "assets/drum_lifter_rotator/",
+      "local_dir": "assets/lifting/drum_lifter_rotator/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "lift_table",
+      "name": "Hydraulic lift table",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=lift_table",
+      "hf_prefix": "assets/lift_table/",
+      "local_dir": "assets/lifting/lift_table/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "tool_balancer",
+      "name": "Spring tool balancer",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=tool_balancer",
+      "hf_prefix": "assets/tool_balancer/",
+      "local_dir": "assets/lifting/tool_balancer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "vertical_lift_module",
+      "name": "Vertical lift module (automated storage tower)",
+      "category": "Storage",
+      "category_slug": "storage",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=vertical_lift_module",
+      "hf_prefix": "assets/vertical_lift_module/",
+      "local_dir": "assets/storage/vertical_lift_module/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pallet_rack",
+      "name": "Pallet rack",
+      "category": "Storage",
+      "category_slug": "storage",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pallet_rack",
+      "hf_prefix": "assets/pallet_rack/",
+      "local_dir": "assets/storage/pallet_rack/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "flow_rack",
+      "name": "Carton flow rack",
+      "category": "Storage",
+      "category_slug": "storage",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=flow_rack",
+      "hf_prefix": "assets/flow_rack/",
+      "local_dir": "assets/storage/flow_rack/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cantilever_rack",
+      "name": "Cantilever rack",
+      "category": "Storage",
+      "category_slug": "storage",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cantilever_rack",
+      "hf_prefix": "assets/cantilever_rack/",
+      "local_dir": "assets/storage/cantilever_rack/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "wire_mesh_container",
+      "name": "Wire mesh container",
+      "category": "Storage",
+      "category_slug": "storage",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=wire_mesh_container",
+      "hf_prefix": "assets/wire_mesh_container/",
+      "local_dir": "assets/storage/wire_mesh_container/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "bin_rack",
+      "name": "Bin rack",
+      "category": "Storage",
+      "category_slug": "storage",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=bin_rack",
+      "hf_prefix": "assets/bin_rack/",
+      "local_dir": "assets/storage/bin_rack/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "vffs_bagging_machine_multihead_weigher",
+      "name": "VFFS bagging machine with multihead weigher",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=vffs_bagging_machine_multihead_weigher",
+      "hf_prefix": "assets/vffs_bagging_machine_multihead_weigher/",
+      "local_dir": "assets/packaging/vffs_bagging_machine_multihead_weigher/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "delta_robot_pick_and_place_case_packer",
+      "name": "Delta robot pick-and-place case packer",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=delta_robot_pick_and_place_case_packer",
+      "hf_prefix": "assets/delta_robot_pick_and_place_case_packer/",
+      "local_dir": "assets/packaging/delta_robot_pick_and_place_case_packer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "rotary_filler_capper_monoblock",
+      "name": "Rotary filler-capper monoblock",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=rotary_filler_capper_monoblock",
+      "hf_prefix": "assets/rotary_filler_capper_monoblock/",
+      "local_dir": "assets/packaging/rotary_filler_capper_monoblock/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "automatic_horizontal_cartoner",
+      "name": "Automatic horizontal cartoner",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=automatic_horizontal_cartoner",
+      "hf_prefix": "assets/automatic_horizontal_cartoner/",
+      "local_dir": "assets/packaging/automatic_horizontal_cartoner/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "bottle_unscrambler_rotary_table",
+      "name": "Rotary bottle unscrambler",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=bottle_unscrambler_rotary_table",
+      "hf_prefix": "assets/bottle_unscrambler_rotary_table/",
+      "local_dir": "assets/packaging/bottle_unscrambler_rotary_table/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "shrink_bundler_film_pack",
+      "name": "Inline sleeve shrink bundler and heat tunnel",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=shrink_bundler_film_pack",
+      "hf_prefix": "assets/shrink_bundler_film_pack/",
+      "local_dir": "assets/packaging/shrink_bundler_film_pack/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "inline_servo_liquid_filler_8_head",
+      "name": "8-head inline servo liquid filler",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=inline_servo_liquid_filler_8_head",
+      "hf_prefix": "assets/inline_servo_liquid_filler_8_head/",
+      "local_dir": "assets/packaging/inline_servo_liquid_filler_8_head/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "tray_former",
+      "name": "Automatic corrugated tray former",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=tray_former",
+      "hf_prefix": "assets/tray_former/",
+      "local_dir": "assets/packaging/tray_former/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "horizontal_flow_wrapper",
+      "name": "Horizontal flow wrapper",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=horizontal_flow_wrapper",
+      "hf_prefix": "assets/horizontal_flow_wrapper/",
+      "local_dir": "assets/packaging/horizontal_flow_wrapper/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "case_erector",
+      "name": "Case erector",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=case_erector",
+      "hf_prefix": "assets/case_erector/",
+      "local_dir": "assets/packaging/case_erector/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "inline_screw_capper_chuck",
+      "name": "Inline servo chuck screw capper",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=inline_screw_capper_chuck",
+      "hf_prefix": "assets/inline_screw_capper_chuck/",
+      "local_dir": "assets/packaging/inline_screw_capper_chuck/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "induction_cap_sealer_tunnel",
+      "name": "Inline foil induction cap sealer tunnel",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=induction_cap_sealer_tunnel",
+      "hf_prefix": "assets/induction_cap_sealer_tunnel/",
+      "local_dir": "assets/packaging/induction_cap_sealer_tunnel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cap_elevator_sorter_feeder",
+      "name": "Cleated cap elevator sorter feeder",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cap_elevator_sorter_feeder",
+      "hf_prefix": "assets/cap_elevator_sorter_feeder/",
+      "local_dir": "assets/packaging/cap_elevator_sorter_feeder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "case_taping_sealer",
+      "name": "Uniform & random case taping sealer",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": true,
+      "page_url": "https://fabkit.dev/asset.html?id=case_taping_sealer",
+      "hf_prefix": "assets/case_taping_sealer/",
+      "local_dir": "assets/packaging/case_taping_sealer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "print_and_apply_labeller",
+      "name": "Print and apply labeller",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=print_and_apply_labeller",
+      "hf_prefix": "assets/print_and_apply_labeller/",
+      "local_dir": "assets/packaging/print_and_apply_labeller/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "bottle_labelling_machine",
+      "name": "Bottle labelling machine (wrap-around)",
+      "category": "Packaging",
+      "category_slug": "packaging",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=bottle_labelling_machine",
+      "hf_prefix": "assets/bottle_labelling_machine/",
+      "local_dir": "assets/packaging/bottle_labelling_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "wire_crimping_machine",
+      "name": "Automatic wire cut-strip-crimp machine",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=wire_crimping_machine",
+      "hf_prefix": "assets/wire_crimping_machine/",
+      "local_dir": "assets/assembly-tools/wire_crimping_machine/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "torque_reaction_arm",
+      "name": "Floor-Pedestal Torque Reaction Arm",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=torque_reaction_arm",
+      "hf_prefix": "assets/torque_reaction_arm/",
+      "local_dir": "assets/assembly-tools/torque_reaction_arm/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "cobot_screwdriving_station",
+      "name": "Inline cobot screwdriving station",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=cobot_screwdriving_station",
+      "hf_prefix": "assets/cobot_screwdriving_station/",
+      "local_dir": "assets/assembly-tools/cobot_screwdriving_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "adhesive_dispensing_gantry_station",
+      "name": "Inline Cartesian adhesive dispensing gantry station",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=adhesive_dispensing_gantry_station",
+      "hf_prefix": "assets/adhesive_dispensing_gantry_station/",
+      "local_dir": "assets/assembly-tools/adhesive_dispensing_gantry_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pneumatic_riveting_clinching_station",
+      "name": "Pneumatic riveting / clinching station",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pneumatic_riveting_clinching_station",
+      "hf_prefix": "assets/pneumatic_riveting_clinching_station/",
+      "local_dir": "assets/assembly-tools/pneumatic_riveting_clinching_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "modular_manual_assembly_workstation",
+      "name": "Modular manual workstation",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=modular_manual_assembly_workstation",
+      "hf_prefix": "assets/modular_manual_assembly_workstation/",
+      "local_dir": "assets/assembly-tools/modular_manual_assembly_workstation/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "servo_press_fit_station",
+      "name": "Servo press-fit workstation",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=servo_press_fit_station",
+      "hf_prefix": "assets/servo_press_fit_station/",
+      "local_dir": "assets/assembly-tools/servo_press_fit_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "hot_melt_glue_gun",
+      "name": "Hot-melt glue gun with stand",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=hot_melt_glue_gun",
+      "hf_prefix": "assets/hot_melt_glue_gun/",
+      "local_dir": "assets/assembly-tools/hot_melt_glue_gun/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "caulking_gun",
+      "name": "Manual caulking gun",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=caulking_gun",
+      "hf_prefix": "assets/caulking_gun/",
+      "local_dir": "assets/assembly-tools/caulking_gun/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "toggle_clamp",
+      "name": "Toggle clamp",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=toggle_clamp",
+      "hf_prefix": "assets/toggle_clamp/",
+      "local_dir": "assets/assembly-tools/toggle_clamp/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "pneumatic_pistol_screwdriver",
+      "name": "Pneumatic pistol-grip screwdriver",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=pneumatic_pistol_screwdriver",
+      "hf_prefix": "assets/pneumatic_pistol_screwdriver/",
+      "local_dir": "assets/assembly-tools/pneumatic_pistol_screwdriver/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "hand_rivet_tool",
+      "name": "Hand blind-rivet tool",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=hand_rivet_tool",
+      "hf_prefix": "assets/hand_rivet_tool/",
+      "local_dir": "assets/assembly-tools/hand_rivet_tool/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "inline_nutrunner",
+      "name": "Inline pneumatic screwdriver",
+      "category": "Assembly tools",
+      "category_slug": "assembly-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=inline_nutrunner",
+      "hf_prefix": "assets/inline_nutrunner/",
+      "local_dir": "assets/assembly-tools/inline_nutrunner/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "conveyor_curing_oven_tunnel",
+      "name": "Conveyor curing oven (tunnel)",
+      "category": "Facility",
+      "category_slug": "facility",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=conveyor_curing_oven_tunnel",
+      "hf_prefix": "assets/conveyor_curing_oven_tunnel/",
+      "local_dir": "assets/facility/conveyor_curing_oven_tunnel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "batch_curing_oven",
+      "name": "Walk-in batch curing oven",
+      "category": "Facility",
+      "category_slug": "facility",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=batch_curing_oven",
+      "hf_prefix": "assets/batch_curing_oven/",
+      "local_dir": "assets/facility/batch_curing_oven/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "spray_tunnel_parts_washer",
+      "name": "Spray tunnel parts washer",
+      "category": "Facility",
+      "category_slug": "facility",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=spray_tunnel_parts_washer",
+      "hf_prefix": "assets/spray_tunnel_parts_washer/",
+      "local_dir": "assets/facility/spray_tunnel_parts_washer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "vertical_cardboard_baler",
+      "name": "Vertical cardboard baler",
+      "category": "Facility",
+      "category_slug": "facility",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=vertical_cardboard_baler",
+      "hf_prefix": "assets/vertical_cardboard_baler/",
+      "local_dir": "assets/facility/vertical_cardboard_baler/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "ride_on_floor_scrubber",
+      "name": "Ride-on floor scrubber-dryer",
+      "category": "Facility",
+      "category_slug": "facility",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=ride_on_floor_scrubber",
+      "hf_prefix": "assets/ride_on_floor_scrubber/",
+      "local_dir": "assets/facility/ride_on_floor_scrubber/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "motor_control_centre_lineup",
+      "name": "Low-voltage motor control centre (MCC) lineup",
+      "category": "Facility",
+      "category_slug": "facility",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=motor_control_centre_lineup",
+      "hf_prefix": "assets/motor_control_centre_lineup/",
+      "local_dir": "assets/facility/motor_control_centre_lineup/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "ultrasonic_cleaning_tank",
+      "name": "Ultrasonic cleaning tank",
+      "category": "Facility",
+      "category_slug": "facility",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=ultrasonic_cleaning_tank",
+      "hf_prefix": "assets/ultrasonic_cleaning_tank/",
+      "local_dir": "assets/facility/ultrasonic_cleaning_tank/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "weld_curtain_screen",
+      "name": "Weld curtain screen",
+      "category": "Safety",
+      "category_slug": "safety",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=weld_curtain_screen",
+      "hf_prefix": "assets/weld_curtain_screen/",
+      "local_dir": "assets/safety/weld_curtain_screen/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "safety_bollard",
+      "name": "Safety bollard and column protector",
+      "category": "Safety",
+      "category_slug": "safety",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=safety_bollard",
+      "hf_prefix": "assets/safety_bollard/",
+      "local_dir": "assets/safety/safety_bollard/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "andon_stack_light",
+      "name": "Andon signal tower (stack light)",
+      "category": "Safety",
+      "category_slug": "safety",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=andon_stack_light",
+      "hf_prefix": "assets/andon_stack_light/",
+      "local_dir": "assets/safety/andon_stack_light/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "bolt_cutter",
+      "name": "Bolt cutter",
+      "category": "Hand tools",
+      "category_slug": "hand-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=bolt_cutter",
+      "hf_prefix": "assets/bolt_cutter/",
+      "local_dir": "assets/hand-tools/bolt_cutter/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "ratchet_crimper",
+      "name": "Ratchet crimping tool",
+      "category": "Hand tools",
+      "category_slug": "hand-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=ratchet_crimper",
+      "hf_prefix": "assets/ratchet_crimper/",
+      "local_dir": "assets/hand-tools/ratchet_crimper/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "aviation_tin_snips",
+      "name": "Compound-action aviation snips",
+      "category": "Hand tools",
+      "category_slug": "hand-tools",
+      "plc_ready": false,
+      "page_url": "https://fabkit.dev/asset.html?id=aviation_tin_snips",
+      "hf_prefix": "assets/aviation_tin_snips/",
+      "local_dir": "assets/hand-tools/aviation_tin_snips/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "sizes": [
+        "small",
+        "default",
+        "large"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/library",
+      "hf_repo": "alaaeldakrory/fabkit"
+    }
+  ]
+}

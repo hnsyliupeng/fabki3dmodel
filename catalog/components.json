@@ -1,0 +1,5040 @@
+{
+  "generated": "2026-12-13",
+  "source": "https://fabkit.dev/components",
+  "count": 270,
+  "note": "Static snapshot; run scripts/scrape_catalog.py to refresh to full 270.",
+  "components": [
+    {
+      "id": "smart_camera",
+      "name": "Smart camera",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=smart_camera",
+      "local_dir": "assets/components/standard/smart_camera/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "valve_52_iso15407_v2",
+      "name": "ISO 15407 5/2 valve",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=valve_52_iso15407_v2",
+      "local_dir": "assets/components/standard/valve_52_iso15407_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "valve_manifold_iso15407_v2",
+      "name": "ISO 15407 valve manifold",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=valve_manifold_iso15407_v2",
+      "local_dir": "assets/components/standard/valve_manifold_iso15407_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "frl_unit_v2",
+      "name": "FRL unit",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=frl_unit_v2",
+      "local_dir": "assets/components/standard/frl_unit_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "cylinder_iso15552",
+      "name": "ISO 15552 cylinder",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=cylinder_iso15552",
+      "local_dir": "assets/components/standard/cylinder_iso15552/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "guided_cylinder_v2",
+      "name": "Guided cylinder",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=guided_cylinder_v2",
+      "local_dir": "assets/components/non-standard/guided_cylinder_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "profile_slot8_v2",
+      "name": "Slot-8 aluminium profile",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=profile_slot8_v2",
+      "local_dir": "assets/components/non-standard/profile_slot8_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "plc_compact_v2",
+      "name": "Compact PLC",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=plc_compact_v2",
+      "local_dir": "assets/components/standard/plc_compact_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "cable_connector_v2",
+      "name": "M8 / M12 cable connector",
+      "category": "Cabling",
+      "category_slug": "cabling",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=cable_connector_v2",
+      "local_dir": "assets/components/standard/cable_connector_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "cable_grommet",
+      "name": "Snap-in grommet",
+      "category": "Cabling",
+      "category_slug": "cabling",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=cable_grommet",
+      "local_dir": "assets/components/non-standard/cable_grommet/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "cable_plug_round_v2",
+      "name": "Round industrial cable plug",
+      "category": "Cabling",
+      "category_slug": "cabling",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=cable_plug_round_v2",
+      "local_dir": "assets/components/standard/cable_plug_round_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "clamp_standoff",
+      "name": "Hex stand-off spacer",
+      "category": "Cabling",
+      "category_slug": "cabling",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=clamp_standoff",
+      "local_dir": "assets/components/standard/clamp_standoff/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "dress_pack_clamp_v2",
+      "name": "Dress-pack clamp",
+      "category": "Cabling",
+      "category_slug": "cabling",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=dress_pack_clamp_v2",
+      "local_dir": "assets/components/non-standard/dress_pack_clamp_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "edge_guard",
+      "name": "Edge protection profile",
+      "category": "Cabling",
+      "category_slug": "cabling",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=edge_guard",
+      "local_dir": "assets/components/non-standard/edge_guard/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "valve_plug_en175301_v2",
+      "name": "Solenoid valve plug EN 175301-803",
+      "category": "Cabling",
+      "category_slug": "cabling",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=valve_plug_en175301_v2",
+      "local_dir": "assets/components/standard/valve_plug_en175301_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "plc_ai_module_v2",
+      "name": "PLC analog input module",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=plc_ai_module_v2",
+      "local_dir": "assets/components/standard/plc_ai_module_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "contactor_v2",
+      "name": "Motor contactor",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=contactor_v2",
+      "local_dir": "assets/components/standard/contactor_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "control_cabinet_v2",
+      "name": "Floor-standing control cabinet",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=control_cabinet_v2",
+      "local_dir": "assets/components/standard/control_cabinet_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "enclosure_2rail_v2",
+      "name": "Wall enclosure, 2 rails",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=enclosure_2rail_v2",
+      "local_dir": "assets/components/standard/enclosure_2rail_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "enclosure_v2",
+      "name": "Wall control enclosure",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=enclosure_v2",
+      "local_dir": "assets/components/standard/enclosure_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "main_isolator_v2",
+      "name": "Main switch-disconnector 3P 25 A",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=main_isolator_v2",
+      "local_dir": "assets/components/standard/main_isolator_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "mcb_3p_v2",
+      "name": "Miniature circuit breaker 3P",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=mcb_3p_v2",
+      "local_dir": "assets/components/standard/mcb_3p_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "mcb_v2",
+      "name": "Miniature circuit breaker 1P",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=mcb_v2",
+      "local_dir": "assets/components/standard/mcb_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "mpcb_v2",
+      "name": "Motor protection circuit breaker",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=mpcb_v2",
+      "local_dir": "assets/components/standard/mpcb_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "psu_24v_3ph_v2",
+      "name": "24 V DC power supply, 3-phase",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=psu_24v_3ph_v2",
+      "local_dir": "assets/components/standard/psu_24v_3ph_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "psu_24v_v2",
+      "name": "24 V DC power supply, 1-phase",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=psu_24v_v2",
+      "local_dir": "assets/components/standard/psu_24v_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "shcs_iso4762_v2",
+      "name": "Socket head cap screw ISO 4762",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=shcs_iso4762_v2",
+      "local_dir": "assets/components/standard/shcs_iso4762_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "t_nut_slot8_v2",
+      "name": "Slot-8 swivel T-nut",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=t_nut_slot8_v2",
+      "local_dir": "assets/components/non-standard/t_nut_slot8_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "washer_iso7089",
+      "name": "Plain washer ISO 7089",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=washer_iso7089",
+      "local_dir": "assets/components/standard/washer_iso7089/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "gripper_finger_v2",
+      "name": "Gripper finger",
+      "category": "Grippers",
+      "category_slug": "grippers",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=gripper_finger_v2",
+      "local_dir": "assets/components/non-standard/gripper_finger_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "parallel_gripper_v2",
+      "name": "Pneumatic parallel gripper",
+      "category": "Grippers",
+      "category_slug": "grippers",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=parallel_gripper_v2",
+      "local_dir": "assets/components/non-standard/parallel_gripper_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "gauge_isolator_v2",
+      "name": "Gauge isolating valve",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=gauge_isolator_v2",
+      "local_dir": "assets/components/standard/gauge_isolator_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "profile_rail_guide",
+      "name": "Profile rail linear guide",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=profile_rail_guide",
+      "local_dir": "assets/components/standard/profile_rail_guide/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "floating_joint_v2",
+      "name": "Floating joint",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=floating_joint_v2",
+      "local_dir": "assets/components/standard/floating_joint_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "flow_control_elbow_v2",
+      "name": "Flow control valve, elbow",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=flow_control_elbow_v2",
+      "local_dir": "assets/components/standard/flow_control_elbow_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "quick_plug_iso6150_v2",
+      "name": "Quick-coupling plug ISO 6150 B",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=quick_plug_iso6150_v2",
+      "local_dir": "assets/components/standard/quick_plug_iso6150_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "rod_clevis_iso8140_v2",
+      "name": "Rod clevis ISO 8140",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=rod_clevis_iso8140_v2",
+      "local_dir": "assets/components/standard/rod_clevis_iso8140_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "silencer_v2",
+      "name": "Exhaust silencer",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=silencer_v2",
+      "local_dir": "assets/components/non-standard/silencer_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "valve_blank_plate_v2",
+      "name": "ISO 15407 blanking plate",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=valve_blank_plate_v2",
+      "local_dir": "assets/components/standard/valve_blank_plate_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "interlock_switch_v2",
+      "name": "Safety interlock switch",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=interlock_switch_v2",
+      "local_dir": "assets/components/standard/interlock_switch_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "safety_light_curtain_v2",
+      "name": "Safety light curtain Type 4",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=safety_light_curtain_v2",
+      "local_dir": "assets/components/standard/safety_light_curtain_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "camera_bracket_v2",
+      "name": "Adjustable camera bracket",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=camera_bracket_v2",
+      "local_dir": "assets/components/non-standard/camera_bracket_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "corner_bracket_slot6",
+      "name": "Slot-6 corner bracket 20x20",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=corner_bracket_slot6",
+      "local_dir": "assets/components/non-standard/corner_bracket_slot6/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "end_cap_slot6",
+      "name": "Slot-6 profile end cap",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=end_cap_slot6",
+      "local_dir": "assets/components/non-standard/end_cap_slot6/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "end_cap_slot8_v2",
+      "name": "Slot-8 profile end cap",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=end_cap_slot8_v2",
+      "local_dir": "assets/components/non-standard/end_cap_slot8_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "profile_slot6",
+      "name": "Slot-6 aluminium profile 20x20",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "non-standard",
+      "page_url": "https://fabkit.dev/component.html?id=profile_slot6",
+      "local_dir": "assets/components/non-standard/profile_slot6/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "gas_regulator_v2",
+      "name": "Gas regulator with flowmeter",
+      "category": "Welding",
+      "category_slug": "welding",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=gas_regulator_v2",
+      "local_dir": "assets/components/standard/gas_regulator_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "mig_power_source_v2",
+      "name": "MIG/MAG welding power source",
+      "category": "Welding",
+      "category_slug": "welding",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=mig_power_source_v2",
+      "local_dir": "assets/components/standard/mig_power_source_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "torch_breakaway_v2",
+      "name": "Torch breakaway mount",
+      "category": "Welding",
+      "category_slug": "welding",
+      "kind": "standard",
+      "page_url": "https://fabkit.dev/component.html?id=torch_breakaway_v2",
+      "local_dir": "assets/components/standard/torch_breakaway_v2/",
+      "formats": [
+        "step",
+        "usd.zip",
+        "glb (.model.bin)",
+        "json"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components"
+    },
+    {
+      "id": "kit_servo_motor",
+      "name": "AC servo motor",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_servo_motor",
+      "local_dir": "assets/components/machine-parts/kit_servo_motor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_servo_motor/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_access_platform_stair_module",
+      "name": "Access platform stair module",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_access_platform_stair_module",
+      "local_dir": "assets/components/machine-parts/kit_access_platform_stair_module/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_access_platform_stair_module/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_air_blast_oil_cooler",
+      "name": "Air blast oil cooler",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_air_blast_oil_cooler",
+      "local_dir": "assets/components/machine-parts/kit_air_blast_oil_cooler/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_air_blast_oil_cooler/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_air_filter_regulator_lubricator_frl",
+      "name": "Air filter regulator lubricator FRL",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_air_filter_regulator_lubricator_frl",
+      "local_dir": "assets/components/machine-parts/kit_air_filter_regulator_lubricator_frl/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_air_filter_regulator_lubricator_frl/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_air_receiver_vertical",
+      "name": "Air receiver vertical",
+      "category": "Facility",
+      "category_slug": "facility",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_air_receiver_vertical",
+      "local_dir": "assets/components/machine-parts/kit_air_receiver_vertical/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_air_receiver_vertical/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_air_service_unit",
+      "name": "Air service unit",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_air_service_unit",
+      "local_dir": "assets/components/machine-parts/kit_air_service_unit/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_air_service_unit/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_aluminium_profile_frame_corner_kit",
+      "name": "Aluminium profile frame corner kit",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_aluminium_profile_frame_corner_kit",
+      "local_dir": "assets/components/machine-parts/kit_aluminium_profile_frame_corner_kit/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_aluminium_profile_frame_corner_kit/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_angle_section",
+      "name": "Angle section",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_angle_section",
+      "local_dir": "assets/components/machine-parts/kit_angle_section/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_angle_section/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_aodd_diaphragm_pump",
+      "name": "Aodd diaphragm pump",
+      "category": "Paint and finishing",
+      "category_slug": "paint-and-finishing",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_aodd_diaphragm_pump",
+      "local_dir": "assets/components/machine-parts/kit_aodd_diaphragm_pump/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_aodd_diaphragm_pump/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_axial_fan",
+      "name": "Axial fan",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_axial_fan",
+      "local_dir": "assets/components/machine-parts/kit_axial_fan/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_axial_fan/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_backlight_panel_led",
+      "name": "Backlight panel LED",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_backlight_panel_led",
+      "local_dir": "assets/components/machine-parts/kit_backlight_panel_led/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_backlight_panel_led/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_ball_crank",
+      "name": "Ball crank",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_ball_crank",
+      "local_dir": "assets/components/machine-parts/kit_ball_crank/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_ball_crank/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_ball_screw",
+      "name": "Ball screw",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_ball_screw",
+      "local_dir": "assets/components/machine-parts/kit_ball_screw/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_ball_screw/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_barrel",
+      "name": "Barrel",
+      "category": "Plastics machinery",
+      "category_slug": "plastics-machinery",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_barrel",
+      "local_dir": "assets/components/machine-parts/kit_barrel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_barrel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_base_plate_with_anchors",
+      "name": "Base plate with anchors",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_base_plate_with_anchors",
+      "local_dir": "assets/components/machine-parts/kit_base_plate_with_anchors/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_base_plate_with_anchors/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_bin_divider_shelf",
+      "name": "Bin divider shelf",
+      "category": "Storage",
+      "category_slug": "storage",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_bin_divider_shelf",
+      "local_dir": "assets/components/machine-parts/kit_bin_divider_shelf/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_bin_divider_shelf/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_bladder_accumulator",
+      "name": "Bladder accumulator",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_bladder_accumulator",
+      "local_dir": "assets/components/machine-parts/kit_bladder_accumulator/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_bladder_accumulator/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_boring_head",
+      "name": "Boring head",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_boring_head",
+      "local_dir": "assets/components/machine-parts/kit_boring_head/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_boring_head/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_bow_shackle_and_swivel_hoist_ring",
+      "name": "Bow shackle and swivel hoist ring",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_bow_shackle_and_swivel_hoist_ring",
+      "local_dir": "assets/components/machine-parts/kit_bow_shackle_and_swivel_hoist_ring/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_bow_shackle_and_swivel_hoist_ring/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_butterfly_valve_wafer",
+      "name": "Butterfly valve wafer",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_butterfly_valve_wafer",
+      "local_dir": "assets/components/machine-parts/kit_butterfly_valve_wafer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_butterfly_valve_wafer/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_cable_tray_ladder",
+      "name": "Cable tray ladder",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_cable_tray_ladder",
+      "local_dir": "assets/components/machine-parts/kit_cable_tray_ladder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_cable_tray_ladder/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_cable_with_gland",
+      "name": "Cable with gland",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_cable_with_gland",
+      "local_dir": "assets/components/machine-parts/kit_cable_with_gland/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_cable_with_gland/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_cetop_directional_valve",
+      "name": "Cetop directional valve",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_cetop_directional_valve",
+      "local_dir": "assets/components/machine-parts/kit_cetop_directional_valve/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_cetop_directional_valve/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_chain_sprocket_set",
+      "name": "Chain sprocket set",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_chain_sprocket_set",
+      "local_dir": "assets/components/machine-parts/kit_chain_sprocket_set/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_chain_sprocket_set/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_channel_section",
+      "name": "Channel section",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_channel_section",
+      "local_dir": "assets/components/machine-parts/kit_channel_section/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_channel_section/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_check_valve_inline",
+      "name": "Check valve inline",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_check_valve_inline",
+      "local_dir": "assets/components/machine-parts/kit_check_valve_inline/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_check_valve_inline/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_chip_bin",
+      "name": "Chip bin",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_chip_bin",
+      "local_dir": "assets/components/machine-parts/kit_chip_bin/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_chip_bin/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_circuit_breaker_mcb_strip",
+      "name": "Circuit breaker mcb strip",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_circuit_breaker_mcb_strip",
+      "local_dir": "assets/components/machine-parts/kit_circuit_breaker_mcb_strip/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_circuit_breaker_mcb_strip/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_cnc_pendant",
+      "name": "CNC pendant",
+      "category": "Operator",
+      "category_slug": "operator",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_cnc_pendant",
+      "local_dir": "assets/components/machine-parts/kit_cnc_pendant/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_cnc_pendant/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_coaxial_light",
+      "name": "Coaxial light",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_coaxial_light",
+      "local_dir": "assets/components/machine-parts/kit_coaxial_light/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_coaxial_light/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_coil_spring",
+      "name": "Coil spring",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_coil_spring",
+      "local_dir": "assets/components/machine-parts/kit_coil_spring/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_coil_spring/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_compact_guided_cylinder",
+      "name": "Compact guided cylinder",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_compact_guided_cylinder",
+      "local_dir": "assets/components/machine-parts/kit_compact_guided_cylinder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_compact_guided_cylinder/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_condensate_drain",
+      "name": "Condensate drain",
+      "category": "Facility",
+      "category_slug": "facility",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_condensate_drain",
+      "local_dir": "assets/components/machine-parts/kit_condensate_drain/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_condensate_drain/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_contactor_motor_starter",
+      "name": "Contactor motor starter",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_contactor_motor_starter",
+      "local_dir": "assets/components/machine-parts/kit_contactor_motor_starter/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_contactor_motor_starter/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_control_box",
+      "name": "Control box",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_control_box",
+      "local_dir": "assets/components/machine-parts/kit_control_box/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_control_box/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_coolant_pump",
+      "name": "Coolant pump",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_coolant_pump",
+      "local_dir": "assets/components/machine-parts/kit_coolant_pump/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_coolant_pump/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_countersunk_screw",
+      "name": "Countersunk screw",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_countersunk_screw",
+      "local_dir": "assets/components/machine-parts/kit_countersunk_screw/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_countersunk_screw/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_delta_arm_link",
+      "name": "Delta arm link",
+      "category": "Automation",
+      "category_slug": "automation",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_delta_arm_link",
+      "local_dir": "assets/components/machine-parts/kit_delta_arm_link/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_delta_arm_link/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_dial_handwheel",
+      "name": "Dial handwheel",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_dial_handwheel",
+      "local_dir": "assets/components/machine-parts/kit_dial_handwheel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_dial_handwheel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_die_set_with_guide_posts",
+      "name": "Die set with guide posts",
+      "category": "Forming",
+      "category_slug": "forming",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_die_set_with_guide_posts",
+      "local_dir": "assets/components/machine-parts/kit_die_set_with_guide_posts/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_die_set_with_guide_posts/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_din_rail_terminal_block_strip",
+      "name": "DIN rail terminal block strip",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_din_rail_terminal_block_strip",
+      "local_dir": "assets/components/machine-parts/kit_din_rail_terminal_block_strip/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_din_rail_terminal_block_strip/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_dome_light_diffuse",
+      "name": "Dome light diffuse",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_dome_light_diffuse",
+      "local_dir": "assets/components/machine-parts/kit_dome_light_diffuse/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_dome_light_diffuse/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_door_interlock_guard_locking",
+      "name": "Door interlock guard locking",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_door_interlock_guard_locking",
+      "local_dir": "assets/components/machine-parts/kit_door_interlock_guard_locking/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_door_interlock_guard_locking/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_door_track",
+      "name": "Door track",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_door_track",
+      "local_dir": "assets/components/machine-parts/kit_door_track/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_door_track/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_dro_readout",
+      "name": "DRO readout",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_dro_readout",
+      "local_dir": "assets/components/machine-parts/kit_dro_readout/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_dro_readout/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_drum_pump_barrel",
+      "name": "Drum pump barrel",
+      "category": "Reels and handling",
+      "category_slug": "reels-and-handling",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_drum_pump_barrel",
+      "local_dir": "assets/components/machine-parts/kit_drum_pump_barrel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_drum_pump_barrel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_drying_lamp_ir_panel",
+      "name": "Drying lamp ir panel",
+      "category": "Paint and finishing",
+      "category_slug": "paint-and-finishing",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_drying_lamp_ir_panel",
+      "local_dir": "assets/components/machine-parts/kit_drying_lamp_ir_panel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_drying_lamp_ir_panel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_earth_clamp",
+      "name": "Earth clamp",
+      "category": "Welding",
+      "category_slug": "welding",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_earth_clamp",
+      "local_dir": "assets/components/machine-parts/kit_earth_clamp/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_earth_clamp/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_estop",
+      "name": "Emergency stop button",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_estop",
+      "local_dir": "assets/components/machine-parts/kit_estop/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_estop/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_energy_chain",
+      "name": "Energy chain",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_energy_chain",
+      "local_dir": "assets/components/machine-parts/kit_energy_chain/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_energy_chain/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "energy_chain",
+      "name": "Energy chain (cable carrier)",
+      "category": "Cabling",
+      "category_slug": "cabling",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=energy_chain",
+      "local_dir": "assets/components/machine-parts/energy_chain/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/energy_chain/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_energy_link",
+      "name": "Energy link",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_energy_link",
+      "local_dir": "assets/components/machine-parts/kit_energy_link/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_energy_link/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_er_collet_holder",
+      "name": "Er collet holder",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_er_collet_holder",
+      "local_dir": "assets/components/machine-parts/kit_er_collet_holder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_er_collet_holder/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_extraction_filter_cassette",
+      "name": "Extraction filter cassette",
+      "category": "Paint and finishing",
+      "category_slug": "paint-and-finishing",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_extraction_filter_cassette",
+      "local_dir": "assets/components/machine-parts/kit_extraction_filter_cassette/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_extraction_filter_cassette/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_festoon_cable_trolley_track",
+      "name": "Festoon cable trolley track",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_festoon_cable_trolley_track",
+      "local_dir": "assets/components/machine-parts/kit_festoon_cable_trolley_track/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_festoon_cable_trolley_track/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_filament_spool",
+      "name": "Filament spool",
+      "category": "Reels and handling",
+      "category_slug": "reels-and-handling",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_filament_spool",
+      "local_dir": "assets/components/machine-parts/kit_filament_spool/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_filament_spool/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_floor_anchor_baseplate_column",
+      "name": "Floor anchor baseplate column",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_floor_anchor_baseplate_column",
+      "local_dir": "assets/components/machine-parts/kit_floor_anchor_baseplate_column/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_floor_anchor_baseplate_column/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_flywheel",
+      "name": "Flywheel",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_flywheel",
+      "local_dir": "assets/components/machine-parts/kit_flywheel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_flywheel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_foot_pedal",
+      "name": "Foot pedal",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_foot_pedal",
+      "local_dir": "assets/components/machine-parts/kit_foot_pedal/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_foot_pedal/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_four_way_toolpost",
+      "name": "Four way toolpost",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_four_way_toolpost",
+      "local_dir": "assets/components/machine-parts/kit_four_way_toolpost/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_four_way_toolpost/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_gas_cylinder_with_regulator",
+      "name": "Gas cylinder with regulator",
+      "category": "Welding",
+      "category_slug": "welding",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_gas_cylinder_with_regulator",
+      "local_dir": "assets/components/machine-parts/kit_gas_cylinder_with_regulator/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_gas_cylinder_with_regulator/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_gas_spring",
+      "name": "Gas spring",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_gas_spring",
+      "local_dir": "assets/components/machine-parts/kit_gas_spring/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_gas_spring/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_gear_rack",
+      "name": "Gear rack",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_gear_rack",
+      "local_dir": "assets/components/machine-parts/kit_gear_rack/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_gear_rack/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_gige_area_scan_camera_c_mount",
+      "name": "Gige area scan camera c mount",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_gige_area_scan_camera_c_mount",
+      "local_dir": "assets/components/machine-parts/kit_gige_area_scan_camera_c_mount/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_gige_area_scan_camera_c_mount/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_graduated_dial",
+      "name": "Graduated dial",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_graduated_dial",
+      "local_dir": "assets/components/machine-parts/kit_graduated_dial/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_graduated_dial/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_guard_rail",
+      "name": "Guard rail",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_guard_rail",
+      "local_dir": "assets/components/machine-parts/kit_guard_rail/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_guard_rail/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hand_pump_hydraulic",
+      "name": "Hand pump hydraulic",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hand_pump_hydraulic",
+      "local_dir": "assets/components/machine-parts/kit_hand_pump_hydraulic/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hand_pump_hydraulic/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_handwheel",
+      "name": "Handwheel",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_handwheel",
+      "local_dir": "assets/components/machine-parts/kit_handwheel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_handwheel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hazard_band",
+      "name": "Hazard band",
+      "category": "Labels",
+      "category_slug": "labels",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hazard_band",
+      "local_dir": "assets/components/machine-parts/kit_hazard_band/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hazard_band/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hex_bolt",
+      "name": "Hex bolt (ISO 4017)",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hex_bolt",
+      "local_dir": "assets/components/machine-parts/kit_hex_bolt/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hex_bolt/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hinge",
+      "name": "Hinge",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hinge",
+      "local_dir": "assets/components/machine-parts/kit_hinge/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hinge/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hinged_belt_conveyor",
+      "name": "Hinged belt conveyor",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hinged_belt_conveyor",
+      "local_dir": "assets/components/machine-parts/kit_hinged_belt_conveyor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hinged_belt_conveyor/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hmi_panel",
+      "name": "HMI panel",
+      "category": "Plastics machinery",
+      "category_slug": "plastics-machinery",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hmi_panel",
+      "local_dir": "assets/components/machine-parts/kit_hmi_panel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hmi_panel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hopper",
+      "name": "Hopper",
+      "category": "Plastics machinery",
+      "category_slug": "plastics-machinery",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hopper",
+      "local_dir": "assets/components/machine-parts/kit_hopper/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hopper/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hose_with_fittings",
+      "name": "Hose with fittings",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hose_with_fittings",
+      "local_dir": "assets/components/machine-parts/kit_hose_with_fittings/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hose_with_fittings/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hydraulic_cylinder_tie_rod",
+      "name": "Hydraulic cylinder tie rod",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hydraulic_cylinder_tie_rod",
+      "local_dir": "assets/components/machine-parts/kit_hydraulic_cylinder_tie_rod/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hydraulic_cylinder_tie_rod/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hydraulic_filter",
+      "name": "Hydraulic filter",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hydraulic_filter",
+      "local_dir": "assets/components/machine-parts/kit_hydraulic_filter/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hydraulic_filter/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hydraulic_fitting_set_jic_orfs",
+      "name": "Hydraulic fitting set jic orfs",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hydraulic_fitting_set_jic_orfs",
+      "local_dir": "assets/components/machine-parts/kit_hydraulic_fitting_set_jic_orfs/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hydraulic_fitting_set_jic_orfs/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hydraulic_gear_pump",
+      "name": "Hydraulic gear pump",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hydraulic_gear_pump",
+      "local_dir": "assets/components/machine-parts/kit_hydraulic_gear_pump/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hydraulic_gear_pump/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hydraulic_manifold_block",
+      "name": "Hydraulic manifold block",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hydraulic_manifold_block",
+      "local_dir": "assets/components/machine-parts/kit_hydraulic_manifold_block/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hydraulic_manifold_block/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hydraulic_power_unit",
+      "name": "Hydraulic power unit",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hydraulic_power_unit",
+      "local_dir": "assets/components/machine-parts/kit_hydraulic_power_unit/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hydraulic_power_unit/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_hydraulic_quick_coupler",
+      "name": "Hydraulic quick coupler",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_hydraulic_quick_coupler",
+      "local_dir": "assets/components/machine-parts/kit_hydraulic_quick_coupler/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_hydraulic_quick_coupler/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_i_beam",
+      "name": "I beam",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_i_beam",
+      "local_dir": "assets/components/machine-parts/kit_i_beam/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_i_beam/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_motor",
+      "name": "IEC electric motor",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_motor",
+      "local_dir": "assets/components/machine-parts/kit_motor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_motor/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "iec_electric_motor",
+      "name": "IEC electric motor (three-phase, frames 63 to 160)",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=iec_electric_motor",
+      "local_dir": "assets/components/machine-parts/iec_electric_motor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/iec_electric_motor/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_iec60309_plug_and_socket",
+      "name": "Iec60309 plug and socket",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_iec60309_plug_and_socket",
+      "local_dir": "assets/components/machine-parts/kit_iec60309_plug_and_socket/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_iec60309_plug_and_socket/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_indexable_face_mill",
+      "name": "Indexable face mill",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_indexable_face_mill",
+      "local_dir": "assets/components/machine-parts/kit_indexable_face_mill/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_indexable_face_mill/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_induction_coil",
+      "name": "Induction coil",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_induction_coil",
+      "local_dir": "assets/components/machine-parts/kit_induction_coil/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_induction_coil/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_inductive_proximity_sensor",
+      "name": "Inductive proximity sensor",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_inductive_proximity_sensor",
+      "local_dir": "assets/components/machine-parts/kit_inductive_proximity_sensor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_inductive_proximity_sensor/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_industrial_code_reader_fixed",
+      "name": "Industrial code reader fixed",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_industrial_code_reader_fixed",
+      "local_dir": "assets/components/machine-parts/kit_industrial_code_reader_fixed/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_industrial_code_reader_fixed/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_industrial_joystick",
+      "name": "Industrial joystick",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_industrial_joystick",
+      "local_dir": "assets/components/machine-parts/kit_industrial_joystick/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_industrial_joystick/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_inline_flow_meter",
+      "name": "Inline flow meter",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_inline_flow_meter",
+      "local_dir": "assets/components/machine-parts/kit_inline_flow_meter/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_inline_flow_meter/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_ip67_io_link_master",
+      "name": "IP67 IO link master",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_ip67_io_link_master",
+      "local_dir": "assets/components/machine-parts/kit_ip67_io_link_master/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_ip67_io_link_master/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "iso_pneumatic_cylinder",
+      "name": "ISO 15552 pneumatic cylinder",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=iso_pneumatic_cylinder",
+      "local_dir": "assets/components/machine-parts/iso_pneumatic_cylinder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/iso_pneumatic_cylinder/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_jaw_coupling",
+      "name": "Jaw coupling",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_jaw_coupling",
+      "local_dir": "assets/components/machine-parts/kit_jaw_coupling/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_jaw_coupling/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_junction_box_with_glands",
+      "name": "Junction box with glands",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_junction_box_with_glands",
+      "local_dir": "assets/components/machine-parts/kit_junction_box_with_glands/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_junction_box_with_glands/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_kanban_flow_rail_lane",
+      "name": "Kanban flow rail lane",
+      "category": "Reels and handling",
+      "category_slug": "reels-and-handling",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_kanban_flow_rail_lane",
+      "local_dir": "assets/components/machine-parts/kit_kanban_flow_rail_lane/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_kanban_flow_rail_lane/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_knob",
+      "name": "Knob",
+      "category": "Grips and handles",
+      "category_slug": "grips-and-handles",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_knob",
+      "local_dir": "assets/components/machine-parts/kit_knob/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_knob/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_laser_line_3d_profiler",
+      "name": "Laser line 3d profiler",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_laser_line_3d_profiler",
+      "local_dir": "assets/components/machine-parts/kit_laser_line_3d_profiler/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_laser_line_3d_profiler/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_lead_screw",
+      "name": "Lead screw",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_lead_screw",
+      "local_dir": "assets/components/machine-parts/kit_lead_screw/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_lead_screw/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_led_high_bay_light",
+      "name": "LED high bay light",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_led_high_bay_light",
+      "local_dir": "assets/components/machine-parts/kit_led_high_bay_light/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_led_high_bay_light/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_led_work_light",
+      "name": "LED work light",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_led_work_light",
+      "local_dir": "assets/components/machine-parts/kit_led_work_light/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_led_work_light/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_levelling_foot",
+      "name": "Levelling foot",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_levelling_foot",
+      "local_dir": "assets/components/machine-parts/kit_levelling_foot/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_levelling_foot/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_lever_handle",
+      "name": "Lever handle",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_lever_handle",
+      "local_dir": "assets/components/machine-parts/kit_lever_handle/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_lever_handle/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_light_curtain_post",
+      "name": "Light curtain post",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_light_curtain_post",
+      "local_dir": "assets/components/machine-parts/kit_light_curtain_post/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_light_curtain_post/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_line_scan_camera_with_bar_light",
+      "name": "Line scan camera with bar light",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_line_scan_camera_with_bar_light",
+      "local_dir": "assets/components/machine-parts/kit_line_scan_camera_with_bar_light/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_line_scan_camera_with_bar_light/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_linear_actuator_electric",
+      "name": "Linear actuator electric",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_linear_actuator_electric",
+      "local_dir": "assets/components/machine-parts/kit_linear_actuator_electric/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_linear_actuator_electric/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "linear_guide_rail",
+      "name": "Linear guide rail with carriages",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=linear_guide_rail",
+      "local_dir": "assets/components/machine-parts/linear_guide_rail/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/linear_guide_rail/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_linear_rail_with_carriage",
+      "name": "Linear rail with carriage",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_linear_rail_with_carriage",
+      "local_dir": "assets/components/machine-parts/kit_linear_rail_with_carriage/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_linear_rail_with_carriage/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_load_cell",
+      "name": "Load cell",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_load_cell",
+      "local_dir": "assets/components/machine-parts/kit_load_cell/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_load_cell/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_load_label",
+      "name": "Load label",
+      "category": "Labels",
+      "category_slug": "labels",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_load_label",
+      "local_dir": "assets/components/machine-parts/kit_load_label/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_load_label/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_machine_levelling_mount_antivibration",
+      "name": "Machine levelling mount antivibration",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_machine_levelling_mount_antivibration",
+      "local_dir": "assets/components/machine-parts/kit_machine_levelling_mount_antivibration/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_machine_levelling_mount_antivibration/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_machine_vise",
+      "name": "Machine vise",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_machine_vise",
+      "local_dir": "assets/components/machine-parts/kit_machine_vise/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_machine_vise/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_magnetic_chuck",
+      "name": "Magnetic chuck",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_magnetic_chuck",
+      "local_dir": "assets/components/machine-parts/kit_magnetic_chuck/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_magnetic_chuck/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_manual_rotary_table",
+      "name": "Manual rotary table",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_manual_rotary_table",
+      "local_dir": "assets/components/machine-parts/kit_manual_rotary_table/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_manual_rotary_table/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_mesh_panel",
+      "name": "Mesh panel",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_mesh_panel",
+      "local_dir": "assets/components/machine-parts/kit_mesh_panel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_mesh_panel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_mig_torch_with_cable",
+      "name": "MIG torch with cable",
+      "category": "Welding",
+      "category_slug": "welding",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_mig_torch_with_cable",
+      "local_dir": "assets/components/machine-parts/kit_mig_torch_with_cable/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_mig_torch_with_cable/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_moulded_grip",
+      "name": "Moulded grip",
+      "category": "Grips and handles",
+      "category_slug": "grips-and-handles",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_moulded_grip",
+      "local_dir": "assets/components/machine-parts/kit_moulded_grip/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_moulded_grip/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_nameplate",
+      "name": "Nameplate",
+      "category": "Labels",
+      "category_slug": "labels",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_nameplate",
+      "local_dir": "assets/components/machine-parts/kit_nameplate/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_nameplate/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_needle_flow_control_valve",
+      "name": "Needle flow control valve",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_needle_flow_control_valve",
+      "local_dir": "assets/components/machine-parts/kit_needle_flow_control_valve/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_needle_flow_control_valve/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "nema_stepper_motor",
+      "name": "NEMA stepper motor (17, 23, 34)",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=nema_stepper_motor",
+      "local_dir": "assets/components/machine-parts/nema_stepper_motor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/nema_stepper_motor/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_oil_skimmer_belt",
+      "name": "Oil skimmer belt",
+      "category": "Facility",
+      "category_slug": "facility",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_oil_skimmer_belt",
+      "local_dir": "assets/components/machine-parts/kit_oil_skimmer_belt/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_oil_skimmer_belt/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_overhead_conveyor_trolley_paint_hook",
+      "name": "Overhead conveyor trolley paint hook",
+      "category": "Paint and finishing",
+      "category_slug": "paint-and-finishing",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_overhead_conveyor_trolley_paint_hook",
+      "local_dir": "assets/components/machine-parts/kit_overhead_conveyor_trolley_paint_hook/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_overhead_conveyor_trolley_paint_hook/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_paint_booth_turntable_stand",
+      "name": "Paint booth turntable stand",
+      "category": "Paint and finishing",
+      "category_slug": "paint-and-finishing",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_paint_booth_turntable_stand",
+      "local_dir": "assets/components/machine-parts/kit_paint_booth_turntable_stand/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_paint_booth_turntable_stand/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pan_screw",
+      "name": "Pan screw",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pan_screw",
+      "local_dir": "assets/components/machine-parts/kit_pan_screw/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pan_screw/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pendant_control_station",
+      "name": "Pendant control station",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pendant_control_station",
+      "local_dir": "assets/components/machine-parts/kit_pendant_control_station/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pendant_control_station/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_permanent_lifting_magnet",
+      "name": "Permanent lifting magnet",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_permanent_lifting_magnet",
+      "local_dir": "assets/components/machine-parts/kit_permanent_lifting_magnet/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_permanent_lifting_magnet/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pillow_block_bearing",
+      "name": "Pillow block bearing",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pillow_block_bearing",
+      "local_dir": "assets/components/machine-parts/kit_pillow_block_bearing/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pillow_block_bearing/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pin",
+      "name": "Pin",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pin",
+      "local_dir": "assets/components/machine-parts/kit_pin/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pin/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pipe_with_flanges",
+      "name": "Pipe with flanges",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pipe_with_flanges",
+      "local_dir": "assets/components/machine-parts/kit_pipe_with_flanges/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pipe_with_flanges/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_planetary_gearbox",
+      "name": "Planetary gearbox",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_planetary_gearbox",
+      "local_dir": "assets/components/machine-parts/kit_planetary_gearbox/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_planetary_gearbox/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_plate_lifting_clamp",
+      "name": "Plate lifting clamp",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_plate_lifting_clamp",
+      "local_dir": "assets/components/machine-parts/kit_plate_lifting_clamp/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_plate_lifting_clamp/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_plate_profile",
+      "name": "Plate profile",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_plate_profile",
+      "local_dir": "assets/components/machine-parts/kit_plate_profile/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_plate_profile/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_plc_rack",
+      "name": "PLC rack",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_plc_rack",
+      "local_dir": "assets/components/machine-parts/kit_plc_rack/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_plc_rack/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pneumatic_cylinder",
+      "name": "Pneumatic cylinder",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pneumatic_cylinder",
+      "local_dir": "assets/components/machine-parts/kit_pneumatic_cylinder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pneumatic_cylinder/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pneumatic_gripper_parallel",
+      "name": "Pneumatic gripper parallel",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pneumatic_gripper_parallel",
+      "local_dir": "assets/components/machine-parts/kit_pneumatic_gripper_parallel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pneumatic_gripper_parallel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_polycarbonate_guard_panel_hinged",
+      "name": "Polycarbonate guard panel hinged",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_polycarbonate_guard_panel_hinged",
+      "local_dir": "assets/components/machine-parts/kit_polycarbonate_guard_panel_hinged/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_polycarbonate_guard_panel_hinged/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_powder_coating_gun_and_hopper",
+      "name": "Powder coating gun and hopper",
+      "category": "Paint and finishing",
+      "category_slug": "paint-and-finishing",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_powder_coating_gun_and_hopper",
+      "local_dir": "assets/components/machine-parts/kit_powder_coating_gun_and_hopper/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_powder_coating_gun_and_hopper/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_power_distribution_block_din",
+      "name": "Power distribution block DIN",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_power_distribution_block_din",
+      "local_dir": "assets/components/machine-parts/kit_power_distribution_block_din/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_power_distribution_block_din/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_power_feed",
+      "name": "Power feed",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_power_feed",
+      "local_dir": "assets/components/machine-parts/kit_power_feed/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_power_feed/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_power_supply_din_24v",
+      "name": "Power supply DIN 24v",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_power_supply_din_24v",
+      "local_dir": "assets/components/machine-parts/kit_power_supply_din_24v/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_power_supply_din_24v/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_precision_lab_balance",
+      "name": "Precision lab balance",
+      "category": "Lab",
+      "category_slug": "lab",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_precision_lab_balance",
+      "local_dir": "assets/components/machine-parts/kit_precision_lab_balance/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_precision_lab_balance/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_press_brake_punch_die_set",
+      "name": "Press brake punch die set",
+      "category": "Forming",
+      "category_slug": "forming",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_press_brake_punch_die_set",
+      "local_dir": "assets/components/machine-parts/kit_press_brake_punch_die_set/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_press_brake_punch_die_set/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pressure_tank",
+      "name": "Pressure tank",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pressure_tank",
+      "local_dir": "assets/components/machine-parts/kit_pressure_tank/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pressure_tank/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pressure_transducer_switch",
+      "name": "Pressure transducer switch",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pressure_transducer_switch",
+      "local_dir": "assets/components/machine-parts/kit_pressure_transducer_switch/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pressure_transducer_switch/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_pyrometer",
+      "name": "Pyrometer",
+      "category": "Metrology",
+      "category_slug": "metrology",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_pyrometer",
+      "local_dir": "assets/components/machine-parts/kit_pyrometer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_pyrometer/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_quill",
+      "name": "Quill",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_quill",
+      "local_dir": "assets/components/machine-parts/kit_quill/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_quill/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_rack_and_pinion_drive_unit",
+      "name": "Rack and pinion drive unit",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_rack_and_pinion_drive_unit",
+      "local_dir": "assets/components/machine-parts/kit_rack_and_pinion_drive_unit/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_rack_and_pinion_drive_unit/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_radial_blower",
+      "name": "Radial blower",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_radial_blower",
+      "local_dir": "assets/components/machine-parts/kit_radial_blower/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_radial_blower/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_refrigerated_air_dryer",
+      "name": "Refrigerated air dryer",
+      "category": "Facility",
+      "category_slug": "facility",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_refrigerated_air_dryer",
+      "local_dir": "assets/components/machine-parts/kit_refrigerated_air_dryer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_refrigerated_air_dryer/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_reject_chute",
+      "name": "Reject chute",
+      "category": "Automation",
+      "category_slug": "automation",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_reject_chute",
+      "local_dir": "assets/components/machine-parts/kit_reject_chute/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_reject_chute/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_ring_light_led",
+      "name": "Ring light LED",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_ring_light_led",
+      "local_dir": "assets/components/machine-parts/kit_ring_light_led/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_ring_light_led/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_rivet",
+      "name": "Rivet",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_rivet",
+      "local_dir": "assets/components/machine-parts/kit_rivet/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_rivet/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_robot_servo_spot_weld_gun",
+      "name": "Robot servo spot weld gun",
+      "category": "Welding",
+      "category_slug": "welding",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_robot_servo_spot_weld_gun",
+      "local_dir": "assets/components/machine-parts/kit_robot_servo_spot_weld_gun/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_robot_servo_spot_weld_gun/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_rodless_band_cylinder",
+      "name": "Rodless band cylinder",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_rodless_band_cylinder",
+      "local_dir": "assets/components/machine-parts/kit_rodless_band_cylinder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_rodless_band_cylinder/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_roller_chain",
+      "name": "Roller chain",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_roller_chain",
+      "local_dir": "assets/components/machine-parts/kit_roller_chain/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_roller_chain/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_rope_pull_safety_switch",
+      "name": "Rope pull safety switch",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_rope_pull_safety_switch",
+      "local_dir": "assets/components/machine-parts/kit_rope_pull_safety_switch/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_rope_pull_safety_switch/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_rotary_actuator_vane",
+      "name": "Rotary actuator vane",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_rotary_actuator_vane",
+      "local_dir": "assets/components/machine-parts/kit_rotary_actuator_vane/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_rotary_actuator_vane/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_rotary_bell_atomizer",
+      "name": "Rotary bell atomizer",
+      "category": "Paint and finishing",
+      "category_slug": "paint-and-finishing",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_rotary_bell_atomizer",
+      "local_dir": "assets/components/machine-parts/kit_rotary_bell_atomizer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_rotary_bell_atomizer/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_rotary_encoder",
+      "name": "Rotary encoder",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_rotary_encoder",
+      "local_dir": "assets/components/machine-parts/kit_rotary_encoder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_rotary_encoder/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_rotary_union",
+      "name": "Rotary union",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_rotary_union",
+      "local_dir": "assets/components/machine-parts/kit_rotary_union/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_rotary_union/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_safety_disconnect_switch",
+      "name": "Safety disconnect switch",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_safety_disconnect_switch",
+      "local_dir": "assets/components/machine-parts/kit_safety_disconnect_switch/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_safety_disconnect_switch/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_safety_interlock_switch",
+      "name": "Safety interlock switch",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_safety_interlock_switch",
+      "local_dir": "assets/components/machine-parts/kit_safety_interlock_switch/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_safety_interlock_switch/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_safety_laser_scanner",
+      "name": "Safety laser scanner",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_safety_laser_scanner",
+      "local_dir": "assets/components/machine-parts/kit_safety_laser_scanner/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_safety_laser_scanner/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_safety_mat_with_controller",
+      "name": "Safety mat with controller",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_safety_mat_with_controller",
+      "local_dir": "assets/components/machine-parts/kit_safety_mat_with_controller/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_safety_mat_with_controller/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_safety_relay_module",
+      "name": "Safety relay module",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_safety_relay_module",
+      "local_dir": "assets/components/machine-parts/kit_safety_relay_module/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_safety_relay_module/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_segmented_hose",
+      "name": "Segmented hose",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_segmented_hose",
+      "local_dir": "assets/components/machine-parts/kit_segmented_hose/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_segmented_hose/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_servo_drive_din",
+      "name": "Servo drive DIN",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_servo_drive_din",
+      "local_dir": "assets/components/machine-parts/kit_servo_drive_din/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_servo_drive_din/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_sheet_lifting_clamp",
+      "name": "Sheet lifting clamp",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_sheet_lifting_clamp",
+      "local_dir": "assets/components/machine-parts/kit_sheet_lifting_clamp/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_sheet_lifting_clamp/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_sheet_metal_enclosure",
+      "name": "Sheet metal enclosure",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_sheet_metal_enclosure",
+      "local_dir": "assets/components/machine-parts/kit_sheet_metal_enclosure/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_sheet_metal_enclosure/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_sliding_door",
+      "name": "Sliding door",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_sliding_door",
+      "local_dir": "assets/components/machine-parts/kit_sliding_door/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_sliding_door/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_sliding_safety_gate",
+      "name": "Sliding safety gate",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_sliding_safety_gate",
+      "local_dir": "assets/components/machine-parts/kit_sliding_safety_gate/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_sliding_safety_gate/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_smart_camera_compact",
+      "name": "Smart camera compact",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_smart_camera_compact",
+      "local_dir": "assets/components/machine-parts/kit_smart_camera_compact/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_smart_camera_compact/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_socket_cap_screw",
+      "name": "Socket cap screw",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_socket_cap_screw",
+      "local_dir": "assets/components/machine-parts/kit_socket_cap_screw/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_socket_cap_screw/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_solenoid_valve_2way_brass",
+      "name": "Solenoid valve 2way brass",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_solenoid_valve_2way_brass",
+      "local_dir": "assets/components/machine-parts/kit_solenoid_valve_2way_brass/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_solenoid_valve_2way_brass/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_solid_tyre_wheel",
+      "name": "Solid tyre wheel",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_solid_tyre_wheel",
+      "local_dir": "assets/components/machine-parts/kit_solid_tyre_wheel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_solid_tyre_wheel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_spindle_nose",
+      "name": "Spindle nose",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_spindle_nose",
+      "local_dir": "assets/components/machine-parts/kit_spindle_nose/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_spindle_nose/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_spindle_r8",
+      "name": "Spindle R8",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_spindle_r8",
+      "local_dir": "assets/components/machine-parts/kit_spindle_r8/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_spindle_r8/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_spiral_duct",
+      "name": "Spiral duct",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_spiral_duct",
+      "local_dir": "assets/components/machine-parts/kit_spiral_duct/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_spiral_duct/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_spreader_beam",
+      "name": "Spreader beam",
+      "category": "Lifting",
+      "category_slug": "lifting",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_spreader_beam",
+      "local_dir": "assets/components/machine-parts/kit_spreader_beam/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_spreader_beam/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_stack_light",
+      "name": "Stack light",
+      "category": "Electrical",
+      "category_slug": "electrical",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_stack_light",
+      "local_dir": "assets/components/machine-parts/kit_stack_light/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_stack_light/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_star_feed_handle",
+      "name": "Star feed handle",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_star_feed_handle",
+      "local_dir": "assets/components/machine-parts/kit_star_feed_handle/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_star_feed_handle/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_structured_light_3d_camera",
+      "name": "Structured light 3d camera",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_structured_light_3d_camera",
+      "local_dir": "assets/components/machine-parts/kit_structured_light_3d_camera/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_structured_light_3d_camera/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_swing_arm",
+      "name": "Swing arm",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_swing_arm",
+      "local_dir": "assets/components/machine-parts/kit_swing_arm/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_swing_arm/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_castor",
+      "name": "Swivel castor",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_castor",
+      "local_dir": "assets/components/machine-parts/kit_castor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_castor/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_t_handle",
+      "name": "T-handle",
+      "category": "Grips and handles",
+      "category_slug": "grips-and-handles",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_t_handle",
+      "local_dir": "assets/components/machine-parts/kit_t_handle/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_t_handle/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_tslot_table",
+      "name": "T-slot table",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_tslot_table",
+      "local_dir": "assets/components/machine-parts/kit_tslot_table/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_tslot_table/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_tailstock_body",
+      "name": "Tailstock body",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_tailstock_body",
+      "local_dir": "assets/components/machine-parts/kit_tailstock_body/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_tailstock_body/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_tailstock_quill",
+      "name": "Tailstock quill",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_tailstock_quill",
+      "local_dir": "assets/components/machine-parts/kit_tailstock_quill/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_tailstock_quill/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_tank_filler_breather_cap",
+      "name": "Tank filler breather cap",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_tank_filler_breather_cap",
+      "local_dir": "assets/components/machine-parts/kit_tank_filler_breather_cap/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_tank_filler_breather_cap/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_tank_sight_glass_gauge",
+      "name": "Tank sight glass gauge",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_tank_sight_glass_gauge",
+      "local_dir": "assets/components/machine-parts/kit_tank_sight_glass_gauge/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_tank_sight_glass_gauge/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_telecentric_lens_camera",
+      "name": "Telecentric lens camera",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_telecentric_lens_camera",
+      "local_dir": "assets/components/machine-parts/kit_telecentric_lens_camera/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_telecentric_lens_camera/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_telescopic_cover",
+      "name": "Telescopic cover",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_telescopic_cover",
+      "local_dir": "assets/components/machine-parts/kit_telescopic_cover/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_telescopic_cover/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_thermal_camera",
+      "name": "Thermal camera",
+      "category": "Vision",
+      "category_slug": "vision",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_thermal_camera",
+      "local_dir": "assets/components/machine-parts/kit_thermal_camera/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_thermal_camera/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_thermocouple_rtd_probe_head",
+      "name": "Thermocouple rtd probe head",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_thermocouple_rtd_probe_head",
+      "local_dir": "assets/components/machine-parts/kit_thermocouple_rtd_probe_head/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_thermocouple_rtd_probe_head/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_threaded_rod",
+      "name": "Threaded rod",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_threaded_rod",
+      "local_dir": "assets/components/machine-parts/kit_threaded_rod/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_threaded_rod/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_three_jaw_chuck",
+      "name": "Three-jaw chuck",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_three_jaw_chuck",
+      "local_dir": "assets/components/machine-parts/kit_three_jaw_chuck/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_three_jaw_chuck/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_tie_bar",
+      "name": "Tie bar",
+      "category": "Plastics machinery",
+      "category_slug": "plastics-machinery",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_tie_bar",
+      "local_dir": "assets/components/machine-parts/kit_tie_bar/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_tie_bar/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_timing_belt_pulley_set",
+      "name": "Timing belt pulley set",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_timing_belt_pulley_set",
+      "local_dir": "assets/components/machine-parts/kit_timing_belt_pulley_set/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_timing_belt_pulley_set/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_toggle_clamp_horizontal_set",
+      "name": "Toggle clamp horizontal set",
+      "category": "Workholding",
+      "category_slug": "workholding",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_toggle_clamp_horizontal_set",
+      "local_dir": "assets/components/machine-parts/kit_toggle_clamp_horizontal_set/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_toggle_clamp_horizontal_set/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_toggle_link",
+      "name": "Toggle link",
+      "category": "Plastics machinery",
+      "category_slug": "plastics-machinery",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_toggle_link",
+      "local_dir": "assets/components/machine-parts/kit_toggle_link/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_toggle_link/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_tube_frame",
+      "name": "Tube frame",
+      "category": "Structure",
+      "category_slug": "structure",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_tube_frame",
+      "local_dir": "assets/components/machine-parts/kit_tube_frame/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_tube_frame/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_turning_roll_wheel",
+      "name": "Turning roll wheel",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_turning_roll_wheel",
+      "local_dir": "assets/components/machine-parts/kit_turning_roll_wheel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_turning_roll_wheel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_two_hand_pedestal",
+      "name": "Two hand pedestal",
+      "category": "Safety",
+      "category_slug": "safety",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_two_hand_pedestal",
+      "local_dir": "assets/components/machine-parts/kit_two_hand_pedestal/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_two_hand_pedestal/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_ultrasonic_level_sensor",
+      "name": "Ultrasonic level sensor",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_ultrasonic_level_sensor",
+      "local_dir": "assets/components/machine-parts/kit_ultrasonic_level_sensor/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_ultrasonic_level_sensor/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_umbrella_carousel",
+      "name": "Umbrella carousel",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_umbrella_carousel",
+      "local_dir": "assets/components/machine-parts/kit_umbrella_carousel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_umbrella_carousel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_v_guideway",
+      "name": "V guideway",
+      "category": "Motion",
+      "category_slug": "motion",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_v_guideway",
+      "local_dir": "assets/components/machine-parts/kit_v_guideway/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_v_guideway/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_vacuum_cup",
+      "name": "Vacuum cup",
+      "category": "Automation",
+      "category_slug": "automation",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_vacuum_cup",
+      "local_dir": "assets/components/machine-parts/kit_vacuum_cup/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_vacuum_cup/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_vacuum_generator_ejector",
+      "name": "Vacuum generator ejector",
+      "category": "Automation",
+      "category_slug": "automation",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_vacuum_generator_ejector",
+      "local_dir": "assets/components/machine-parts/kit_vacuum_generator_ejector/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_vacuum_generator_ejector/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_valve_terminal_manifold",
+      "name": "Valve terminal manifold",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_valve_terminal_manifold",
+      "local_dir": "assets/components/machine-parts/kit_valve_terminal_manifold/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_valve_terminal_manifold/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_vfd_drive",
+      "name": "VFD drive",
+      "category": "Controls and sensors",
+      "category_slug": "controls-and-sensors",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_vfd_drive",
+      "local_dir": "assets/components/machine-parts/kit_vfd_drive/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_vfd_drive/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_vibratory_bowl_feeder",
+      "name": "Vibratory bowl feeder",
+      "category": "Automation",
+      "category_slug": "automation",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_vibratory_bowl_feeder",
+      "local_dir": "assets/components/machine-parts/kit_vibratory_bowl_feeder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_vibratory_bowl_feeder/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_vision_camera",
+      "name": "Vision camera",
+      "category": "Automation",
+      "category_slug": "automation",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_vision_camera",
+      "local_dir": "assets/components/machine-parts/kit_vision_camera/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_vision_camera/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_warning_label",
+      "name": "Warning label",
+      "category": "Labels",
+      "category_slug": "labels",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_warning_label",
+      "local_dir": "assets/components/machine-parts/kit_warning_label/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_warning_label/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_washer",
+      "name": "Washer",
+      "category": "Fasteners and hardware",
+      "category_slug": "fasteners-and-hardware",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_washer",
+      "local_dir": "assets/components/machine-parts/kit_washer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_washer/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_way_bellows",
+      "name": "Way bellows",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_way_bellows",
+      "local_dir": "assets/components/machine-parts/kit_way_bellows/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_way_bellows/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_wire_feeder",
+      "name": "Wire feeder",
+      "category": "Welding",
+      "category_slug": "welding",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_wire_feeder",
+      "local_dir": "assets/components/machine-parts/kit_wire_feeder/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_wire_feeder/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_wire_reel",
+      "name": "Wire reel",
+      "category": "Reels and handling",
+      "category_slug": "reels-and-handling",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_wire_reel",
+      "local_dir": "assets/components/machine-parts/kit_wire_reel/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_wire_reel/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_work_light",
+      "name": "Work light",
+      "category": "Machine tool",
+      "category_slug": "machine-tool",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_work_light",
+      "local_dir": "assets/components/machine-parts/kit_work_light/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_work_light/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_worm_gearbox",
+      "name": "Worm gearbox",
+      "category": "Drives",
+      "category_slug": "drives",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_worm_gearbox",
+      "local_dir": "assets/components/machine-parts/kit_worm_gearbox/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_worm_gearbox/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    },
+    {
+      "id": "kit_y_strainer",
+      "name": "Y strainer",
+      "category": "Fluid power",
+      "category_slug": "fluid-power",
+      "kind": "machine-part",
+      "page_url": "https://fabkit.dev/asset.html?id=kit_y_strainer",
+      "local_dir": "assets/components/machine-parts/kit_y_strainer/",
+      "formats": [
+        "usd.zip",
+        "fbx.zip",
+        "glb",
+        "simready.zip"
+      ],
+      "license": "CC BY 4.0",
+      "source": "https://fabkit.dev/components",
+      "hf_prefix": "assets/kit_y_strainer/",
+      "hf_repo": "alaaeldakrory/fabkit"
+    }
+  ]
+}
