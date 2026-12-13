@@ -63,13 +63,21 @@ jobs:
       - name: 按分类打包（每包 < 2 GB）
         run: |
           mkdir -p dist
+          # 整机按 15 个分类目录打包；组件进一步按 standard/non-standard/machine-parts 分开。
           for d in assets/*/; do
             name=$(basename "$d")
-            [ "$name" = "_download_report.json" ] && continue
-            # 只打包实际下载到的二进制，不为其他分类的 README/占位文件建空包
+            [ "$name" = "components" ] && continue
             if ! find "$d" -type f \( -name '*.zip' -o -name '*.glb' -o -name '*.model.bin' -o -name '*.step' \) -print -quit | grep -q .; then continue; fi
             tar -czf "dist/fabkit-${name}.tar.gz" "$d"
+            test "$(stat -c%s "dist/fabkit-${name}.tar.gz")" -lt 2000000000
             ls -lh "dist/fabkit-${name}.tar.gz"
+          done
+          for d in assets/components/*/; do
+            name=$(basename "$d")
+            if ! find "$d" -type f \( -name '*.zip' -o -name '*.glb' -o -name '*.model.bin' -o -name '*.step' \) -print -quit | grep -q .; then continue; fi
+            tar -czf "dist/fabkit-components-${name}.tar.gz" "$d"
+            test "$(stat -c%s "dist/fabkit-components-${name}.tar.gz")" -lt 2000000000
+            ls -lh "dist/fabkit-components-${name}.tar.gz"
           done
           cp assets/_download_report.json dist/ 2>/dev/null || true
           ls -lh dist/
