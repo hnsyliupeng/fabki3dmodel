@@ -1,0 +1,16 @@
+# 下载的二进制（体积大，通过 GitHub Release 分发；如需进 Git 请用 LFS，见 .gitattributes）
+assets/**/*.zip
+assets/**/*.glb
+assets/**/*.model.bin
+assets/**/*.step
+assets/**/*.usda
+assets/**/*.fbx
+assets/**/*.usdc
+assets/**/*.usdz
+# 保留目录占位与报告
+!assets/**/.gitkeep
+!assets/_download_report.json
+# 临时
+__pycache__/
+*.pyc
+.DS_Store

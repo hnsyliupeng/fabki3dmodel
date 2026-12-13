@@ -1,0 +1,80 @@
+{
+  "generated": "2026-12-13",
+  "categories": [
+    {
+      "category": "Additive",
+      "slug": "additive",
+      "count": 5
+    },
+    {
+      "category": "Assembly tools",
+      "slug": "assembly-tools",
+      "count": 13
+    },
+    {
+      "category": "Automation",
+      "slug": "automation",
+      "count": 18
+    },
+    {
+      "category": "Cutting & forming",
+      "slug": "cutting-forming",
+      "count": 15
+    },
+    {
+      "category": "Facility",
+      "slug": "facility",
+      "count": 7
+    },
+    {
+      "category": "Hand tools",
+      "slug": "hand-tools",
+      "count": 3
+    },
+    {
+      "category": "Lifting",
+      "slug": "lifting",
+      "count": 11
+    },
+    {
+      "category": "Machine tools",
+      "slug": "machine-tools",
+      "count": 15
+    },
+    {
+      "category": "Material handling",
+      "slug": "material-handling",
+      "count": 33
+    },
+    {
+      "category": "Metrology",
+      "slug": "metrology",
+      "count": 18
+    },
+    {
+      "category": "Packaging",
+      "slug": "packaging",
+      "count": 16
+    },
+    {
+      "category": "Plastics & casting",
+      "slug": "plastics-casting",
+      "count": 4
+    },
+    {
+      "category": "Safety",
+      "slug": "safety",
+      "count": 3
+    },
+    {
+      "category": "Storage",
+      "slug": "storage",
+      "count": 6
+    },
+    {
+      "category": "Welding",
+      "slug": "welding",
+      "count": 12
+    }
+  ]
+}
