@@ -32,30 +32,25 @@ FabKit 资产下载器 — 从 HuggingFace + fabkit.dev 下载 USD / GLB（可�
   # 断点续传 + 校验 sha256（默认开启）
   python3 scripts/download_fabkit.py --kind machines --formats usd,glb --sizes default --verify
 
-依赖：仅 Python 3.9+ 标准库（urllib）。可选：pip install huggingface_hub（更快/更稳）。
+依赖：仅 Python 3.9+ 标准库（urllib）；不需要安装额外包。
 输出：assets/<category-slug>/<asset_id>/<原始文件名>，并写 assets/_download_report.json
 许可：CC BY 4.0，使用请注明 FabKit（https://fabkit.dev）。
 """
 from __future__ import annotations
 
 import argparse
-import csv
 import hashlib
 import json
-import os
 import re
 import sys
 import time
-import urllib.request
 import urllib.error
+import urllib.request
 from pathlib import Path
 
 HF_REPO = "alaaeldakrory/fabkit"
 HF_BASE = f"https://huggingface.co/datasets/{HF_REPO}/resolve/main"
 MANIFEST_URL = f"{HF_BASE}/manifest.json"
-LIBRARY_URL = "https://fabkit.dev/library"
-COMPONENTS_URL = "https://fabkit.dev/components"
-
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG_MACHINES = ROOT / "catalog" / "machines.json"
 CATALOG_COMPONENTS = ROOT / "catalog" / "components.json"
@@ -87,16 +82,13 @@ def sha256_file(p: Path, chunk: int = 1 << 20) -> str:
 
 def download_one(url: str, dest: Path, expected_sha: str | None, expected_bytes: int | None,
                  verify: bool, retries: int = 3) -> str:
-    """下载单个文件，支持续传（Range）与 sha256 校验。返回 ok|skip|fail。"""
+    """Download one file with HTTP Range resume and optional SHA-256 validation."""
     dest.parent.mkdir(parents=True, exist_ok=True)
     if dest.exists() and dest.stat().st_size > 0:
         if verify and expected_sha:
             if sha256_file(dest) == expected_sha:
                 return "skip"
-        elif expected_bytes is not None and dest.stat().st_size == expected_bytes:
-            return "skip"
-        elif not verify:
-            # 已存在且非空：跳过（用 --force 强制重下）
+        elif expected_bytes is None or dest.stat().st_size == expected_bytes:
             return "skip"
 
     last_err = None
@@ -104,18 +96,18 @@ def download_one(url: str, dest: Path, expected_sha: str | None, expected_bytes:
         try:
             resume_from = dest.stat().st_size if dest.exists() else 0
             headers = dict(UA)
-            if resume_from > 0:
+            if resume_from:
                 headers["Range"] = f"bytes={resume_from}-"
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=120) as r:  # noqa: S310
-                mode = "ab" if (resume_from > 0 and r.status == 206) else "wb"
-                if mode == "wb":
+                append = resume_from > 0 and r.status == 206
+                if not append:
                     resume_from = 0
-                total = r.headers.get("Content-Length")
-                total = (int(total) + resume_from) if total else expected_bytes
+                total_header = r.headers.get("Content-Length")
+                total = int(total_header) + resume_from if total_header else expected_bytes
                 done = resume_from
                 t0 = time.time()
-                with dest.open(mode) as f:
+                with dest.open("ab" if append else "wb") as f:
                     while True:
                         buf = r.read(1 << 20)
                         if not buf:
@@ -123,18 +115,30 @@ def download_one(url: str, dest: Path, expected_sha: str | None, expected_bytes:
                         f.write(buf)
                         done += len(buf)
                         if total and done % (8 << 20) < (1 << 20):
-                            pct = done * 100 // total
-                            log(f"    {dest.name}: {pct}% ({done/1e6:.1f} MB)")
-            if expected_bytes is not None and dest.stat().st_size != expected_bytes:
-                raise IOError(f"size mismatch: got {dest.stat().st_size}, want {expected_bytes}")
+                            log(f"    {dest.name}: {done * 100 // total}% ({done/1e6:.1f} MB)")
+            actual_size = dest.stat().st_size
+            if expected_bytes is not None and actual_size != expected_bytes:
+                raise IOError(f"size mismatch: got {actual_size}, want {expected_bytes}")
             if verify and expected_sha and sha256_file(dest) != expected_sha:
                 raise IOError("sha256 mismatch")
-            log(f"    OK {dest.name} ({dest.stat().st_size/1e6:.1f} MB, {time.time()-t0:.1f}s)")
+            log(f"    OK {dest.name} ({actual_size/1e6:.1f} MB, {time.time()-t0:.1f}s)")
             return "ok"
         except Exception as e:  # noqa: BLE001
             last_err = e
+            # Restart only when the local file is known to be invalid; preserve partial
+            # downloads after transient network errors so the next attempt can use Range.
+            invalid_file = (str(e).startswith("size mismatch") or str(e) == "sha256 mismatch"
+                            or (isinstance(e, urllib.error.HTTPError) and e.code == 416)
+                            or (expected_bytes is not None and dest.exists()
+                                and dest.stat().st_size > expected_bytes))
+            if invalid_file and dest.exists():
+                try:
+                    dest.unlink()
+                except OSError:
+                    pass
             log(f"    retry {attempt}/{retries} {dest.name}: {e}")
-            time.sleep(2 * attempt)
+            if attempt < retries:
+                time.sleep(2 * attempt)
     log(f"    FAIL {dest.name}: {last_err}")
     return "fail"
 
@@ -262,15 +266,10 @@ def main():
     ap.add_argument("--verify", action="store_true", default=True, help="校验 sha256（默认开）")
     ap.add_argument("--no-verify", dest="verify", action="store_false")
     ap.add_argument("--force", action="store_true", help="已存在也重下")
-    ap.add_argument("--workers", type=int, default=1, help="并发数（默认 1；建议 2-4）")
     args = ap.parse_args()
 
     formats = {f.strip().lower() for f in args.formats.split(",") if f.strip()}
     sizes = {s.strip().lower() for s in args.sizes.split(",") if s.strip()}
-    if args.force:
-        # 强制重下：删掉已存在文件再下
-        pass
-
     machines = load_catalog(CATALOG_MACHINES) if args.kind in ("machines", "all") else []
     components = load_catalog(CATALOG_COMPONENTS) if args.kind in ("components", "all") else []
 
@@ -281,16 +280,18 @@ def main():
         return 0
 
     plan = []
+    manifest = None
     if machines:
         manifest = fetch_manifest()
         log(f"上游清单生成时间: {manifest.get('generated')}，资产数: {len(manifest.get('assets', {}))}")
         plan += plan_machines(machines, manifest, formats, sizes, args.category, args.asset)
     if components:
-        # machine-parts 走 HF
+        # machine-parts 也由同一 HuggingFace manifest 提供。
         mp = [c for c in components if c.get("kind") == "machine-part"]
         if mp:
-            manifest = manifest if "manifest" in dir() else fetch_manifest()
-            # 转成 machines 结构复用
+            if manifest is None:
+                manifest = fetch_manifest()
+                log(f"上游清单生成时间: {manifest.get('generated')}，资产数: {len(manifest.get('assets', {}))}")
             mp_as_m = [{"id": c["id"], "category_slug": c["category_slug"], "category": c["category"],
                         "local_dir": c["local_dir"]} for c in mp]
             plan += plan_machines(mp_as_m, manifest, formats, sizes, args.category, args.asset)

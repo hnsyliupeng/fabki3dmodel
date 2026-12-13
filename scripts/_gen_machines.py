@@ -228,7 +228,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 (root/"catalog").mkdir(exist_ok=True)
 (root/"catalog"/"machines.json").write_text(json.dumps({"generated":"2026-12-13","source":"https://fabkit.dev/library","count":len(out),"machines":out}, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
 with open(root/"catalog"/"machines.csv","w",newline="",encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=["id","name","category","category_slug","plc_ready","page_url","local_dir"])
+    w = csv.DictWriter(f, fieldnames=["id","name","category","category_slug","plc_ready","page_url","local_dir"], lineterminator="\n")
     w.writeheader()
     for m in out:
         w.writerow({k:m[k] for k in w.fieldnames})

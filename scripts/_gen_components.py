@@ -3,7 +3,14 @@
 import json, csv, pathlib
 
 # (id, name, category, kind) kind: standard | non-standard | machine-part
-# Standard/non-standard from https://fabkit.dev/components (component.html)
+# The 9 standard-part families are explicitly listed by FabKit's standard filter;
+# the other 40 non-machine component families are non-standard.
+STANDARD_IDS = {
+    "valve_52_iso15407_v2", "valve_manifold_iso15407_v2", "cylinder_iso15552",
+    "valve_plug_en175301_v2", "shcs_iso4762_v2", "washer_iso7089",
+    "quick_plug_iso6150_v2", "rod_clevis_iso8140_v2", "valve_blank_plate_v2",
+}
+# Component names/categories are from https://fabkit.dev/components.
 STD = [
  ("smart_camera","Smart camera","Controls and sensors","standard"),
  ("valve_52_iso15407_v2","ISO 15407 5/2 valve","Fluid power","standard"),
@@ -285,7 +292,8 @@ def slug(s):
     return s.lower().replace(" & ","-").replace(" ","-")
 
 out = []
-for aid, name, cat, kind in STD:
+for aid, name, cat, _kind in STD:
+    kind = "standard" if aid in STANDARD_IDS else "non-standard"
     out.append({
         "id": aid, "name": name, "category": cat, "category_slug": slug(cat),
         "kind": kind,
@@ -309,9 +317,9 @@ for aid, name, cat in MP:
     })
 
 root = pathlib.Path(__file__).resolve().parent.parent
-(root/"catalog"/"components.json").write_text(json.dumps({"generated":"2026-12-13","source":"https://fabkit.dev/components","count":len(out),"note":"Static snapshot; run scripts/scrape_catalog.py to refresh to full 270.","components":out}, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
+(root/"catalog"/"components.json").write_text(json.dumps({"generated":"2026-12-13","source":"https://fabkit.dev/components","count":len(out),"components":out}, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
 with open(root/"catalog"/"components.csv","w",newline="",encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=["id","name","category","kind","page_url","local_dir"])
+    w = csv.DictWriter(f, fieldnames=["id","name","category","kind","page_url","local_dir"], lineterminator="\n")
     w.writeheader()
     for c in out:
         w.writerow({k:c[k] for k in w.fieldnames})

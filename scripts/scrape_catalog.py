@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-刷新 catalog/*.json：从 https://fabkit.dev/library 与 /components 重新抓取资产列表。
-仅用标准库。用法：
-  python3 scripts/scrape_catalog.py            # 刷新 machines + components
-  python3 scripts/scrape_catalog.py --machines # 只刷整机
+审计 catalog/*.json：对比 https://fabkit.dev/library 与 /components 当前 ID 列表。
+只报告上游新增/下线项；分类与名称需人工核对后更新，避免把不完整抓取写入目录。
+用法：
+  python3 scripts/scrape_catalog.py            # 检查 machines + components
+  python3 scripts/scrape_catalog.py --machines # 只检查整机
 """
 from __future__ import annotations
 import argparse, csv, json, re, sys, urllib.request

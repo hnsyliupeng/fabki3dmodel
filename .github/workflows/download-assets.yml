@@ -7,6 +7,15 @@ name: Download FabKit assets
 on:
   workflow_dispatch:
     inputs:
+      kind:
+        description: "下载内容范围"
+        required: true
+        type: choice
+        options:
+          - machines
+          - components
+          - all
+        default: machines
       category:
         description: "分类 slug（留空=全部）。如 automation / cutting-forming / material-handling / metrology"
         required: false
@@ -40,10 +49,16 @@ jobs:
         with:
           python-version: "3.11"
       - name: 下载资产
+        env:
+          INPUT_KIND: ${{ inputs.kind }}
+          INPUT_CATEGORY: ${{ inputs.category }}
+          INPUT_ASSET: ${{ inputs.asset }}
+          INPUT_FORMATS: ${{ inputs.formats }}
+          INPUT_SIZES: ${{ inputs.sizes }}
         run: |
-          ARGS=(--kind machines --formats "${{ inputs.formats }}" --sizes "${{ inputs.sizes }}")
-          if [ -n "${{ inputs.category }}" ]; then ARGS+=(--category "${{ inputs.category }}"); fi
-          if [ -n "${{ inputs.asset }}" ]; then ARGS+=(--asset "${{ inputs.asset }}"); fi
+          ARGS=(--kind "$INPUT_KIND" --formats "$INPUT_FORMATS" --sizes "$INPUT_SIZES")
+          if [ -n "$INPUT_CATEGORY" ]; then ARGS+=(--category "$INPUT_CATEGORY"); fi
+          if [ -n "$INPUT_ASSET" ]; then ARGS+=(--asset "$INPUT_ASSET"); fi
           python3 scripts/download_fabkit.py "${ARGS[@]}"
       - name: 按分类打包（每包 < 2 GB）
         run: |
@@ -51,8 +66,8 @@ jobs:
           for d in assets/*/; do
             name=$(basename "$d")
             [ "$name" = "_download_report.json" ] && continue
-            # 空目录跳过
-            if [ -z "$(find "$d" -type f | head -n1)" ]; then continue; fi
+            # 只打包实际下载到的二进制，不为其他分类的 README/占位文件建空包
+            if ! find "$d" -type f \( -name '*.zip' -o -name '*.glb' -o -name '*.model.bin' -o -name '*.step' \) -print -quit | grep -q .; then continue; fi
             tar -czf "dist/fabkit-${name}.tar.gz" "$d"
             ls -lh "dist/fabkit-${name}.tar.gz"
           done
@@ -61,8 +76,9 @@ jobs:
       - name: 发布 Release
         env:
           GH_TOKEN: ${{ github.token }}
+          INPUT_TAG: ${{ inputs.tag }}
         run: |
-          TAG="${{ inputs.tag }}"
+          TAG="$INPUT_TAG"
           if [ -z "$TAG" ]; then TAG="fabkit-$(date +%Y%m%d)"; fi
           echo "Release tag: $TAG"
           gh release create "$TAG" dist/* \

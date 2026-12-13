@@ -64,8 +64,9 @@ python3 scripts/download_fabkit.py --kind machines --formats usd,glb --sizes def
 
 ### 3) 用 GitHub Actions 下载（无需本地网络）
 
-仓库 → **Actions → Download FabKit assets → Run workflow**，可填分类/资产/格式/尺寸，
-跑完自动生成 **Release**（如 `fabkit-20261213`），每个分类一个 `.tar.gz`，直接下载解包即可。
+合并本分支后，仓库 → **Actions → Download FabKit assets → Run workflow**，可选整机/组件/全部，
+并填写分类/资产/格式/尺寸；跑完自动生成 **Release**（如 `fabkit-20261213`），每个分类一个 `.tar.gz`，直接下载解包即可。
+注意：GitHub 只会显示默认分支上已启用的 workflow；本分支合并前，Actions 入口尚不可用。
 
 ## 分类一览（整机 179 台）
 
@@ -119,13 +120,12 @@ fabki3dmodel/
   scripts/
     download_fabkit.py       # 主下载器（USD/GLB 按分类）
     download_fabkit.sh       # 一键封装
-    scrape_catalog.py        # 刷新目录
+    scrape_catalog.py        # 对比上游 ID，报告目录变更
   assets/                    # 下载落盘（按分类，见上表）
     <category>/<asset_id>/   # 每资产一目录
     components/{standard,non-standard,machine-parts}/
   .github/workflows/
     download-assets.yml      # 手动触发 → Release 分包
-    update-catalog.yml       # 每周刷新目录
 ```
 
 ## 增量更新

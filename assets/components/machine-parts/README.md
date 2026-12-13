@@ -226,4 +226,4 @@
 | `linear_guide_rail` | Linear guide rail with carriages | Motion | [打开](https://fabkit.dev/asset.html?id=linear_guide_rail) |
 | `nema_stepper_motor` | NEMA stepper motor (17, 23, 34) | Drives | [打开](https://fabkit.dev/asset.html?id=nema_stepper_motor) |
 
-下载：`python3 scripts/download_fabkit.py --kind components --formats step,usd,glb --sizes all`
+下载：`python3 scripts/download_fabkit.py --kind components --formats step,usd,glb`
